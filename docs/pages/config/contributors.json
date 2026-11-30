@@ -22,8 +22,7 @@
       { "name": "Reviewer-25", "assigned": "2024-07-02" },
       { "name": "Issue-Opener-5", "assigned": "2024-08-22" },
       { "name": "Issue-Opener-10", "assigned": "2024-08-24" },
-      { "name": "Issue-Opener-25", "assigned": "2024-09-25" },
-      { "name": "Active-Last-30d", "lastActive": "2026-09-15" }
+      { "name": "Issue-Opener-25", "assigned": "2024-09-25" }
     ]
   },
   "fredriksvantes": {
@@ -82,7 +81,9 @@
       { "name": "Framework-Steward", "framework": "Community Management" },
       { "name": "First-Contribution", "assigned": "2025-01-29" },
       { "name": "Contributor-5", "assigned": "2026-07-08" },
-      { "name": "First-Review", "assigned": "2025-12-16" }
+      { "name": "Contributor-10", "assigned": "2026-11-24" },
+      { "name": "First-Review", "assigned": "2025-12-16" },
+      { "name": "Active-Last-7d", "lastActive": "2026-11-24" }
     ]
   },
   "robert": {
@@ -193,7 +194,7 @@
       { "name": "First-Contribution", "assigned": "2025-07-10" },
       { "name": "First-Review", "assigned": "2025-09-25" },
       { "name": "Reviewer-10", "assigned": "2026-09-17" },
-      { "name": "Active-Last-30d", "lastActive": "2026-09-23" }
+      { "name": "Active-Last-7d", "lastActive": "2026-11-26" }
     ]
   },
   "njelich": {
@@ -446,7 +447,7 @@
     "badges": [
       { "name": "Framework-Steward", "assigned": "2026-09-21", "framework": "Supply Chain" },
       { "name": "First-Contribution", "assigned": "2026-08-31" },
-      { "name": "Active-Last-7d", "lastActive": "2026-10-13" }
+      { "name": "First-Review", "assigned": "2026-11-19" }
     ]
   },
   "scode2277": {
@@ -469,7 +470,7 @@
       { "name": "First-Review", "assigned": "2025-08-12" },
       { "name": "Reviewer-10", "assigned": "2025-09-12" },
       { "name": "Reviewer-25", "assigned": "2026-03-20" },
-      { "name": "Active-Last-7d", "lastActive": "2026-10-13" }
+      { "name": "Active-Last-7d", "lastActive": "2026-11-30" }
     ]
   },
   "gunnim": {
@@ -805,7 +806,8 @@
     "role": "contributor",
     "description": "Frameworks Contributor",
     "badges": [
-      { "name": "First-Contribution", "assigned": "2026-05-24" }
+      { "name": "First-Contribution", "assigned": "2026-05-24" },
+      { "name": "Dormant-90d+", "lastActive": "2026-08-31" }
     ]
   },
   "tansawit": {
@@ -868,7 +870,8 @@
     "role": "contributor",
     "description": "Frameworks Contributor",
     "badges": [
-      { "name": "First-Contribution", "assigned": "2026-08-31" }
+      { "name": "First-Contribution", "assigned": "2026-08-31" },
+      { "name": "Dormant-90d+", "lastActive": "2026-08-31" }
     ]
   },
   "tayvano": {
@@ -896,8 +899,7 @@
     "role": "contributor",
     "description": "Frameworks Contributor",
     "badges": [
-      { "name": "First-Contribution", "assigned": "2026-08-19" },
-      { "name": "Active-Last-7d", "lastActive": "2026-10-06" }
+      { "name": "First-Contribution", "assigned": "2026-08-19" }
     ]
   },
   "michael-lewellen": {
@@ -926,6 +928,22 @@
     "description": "Co-author of the OpenZeppelin Security Council Best Practices guide",
     "badges": []
   },
+  "cryptostrapon": {
+    "slug": "cryptostrapon",
+    "name": "cryptostrapon",
+    "avatar": "https://avatars.githubusercontent.com/cryptostrapon",
+    "github": "https://github.com/cryptostrapon",
+    "twitter": null,
+    "website": null,
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": "Frameworks Contributor",
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-11-11" },
+      { "name": "Active-Last-30d", "lastActive": "2026-11-11" }
+    ]
+  },
   "mevdao-org": {
     "slug": "mevdao-org",
     "name": "MEV DAO Engineering",
@@ -937,7 +955,27 @@
     "job_title": null,
     "role": "contributor",
     "description": "Frameworks Contributor",
-    "badges": []
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-11-11" },
+      { "name": "Active-Last-30d", "lastActive": "2026-11-11" }
+    ]
+  },
+  "walletinsights": {
+    "slug": "walletinsights",
+    "name": "walletinsights",
+    "avatar": "https://avatars.githubusercontent.com/walletinsights",
+    "github": "https://github.com/walletinsights",
+    "twitter": null,
+    "website": null,
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": "Frameworks Contributor",
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-11-17" },
+      { "name": "New-Joiner", "lastActive": "2026-11-17" },
+      { "name": "Active-Last-7d", "lastActive": "2026-11-27" }
+    ]
   },
   "sofiabobadilla": {
     "slug": "sofiabobadilla",
@@ -950,6 +988,42 @@
     "job_title": null,
     "role": "contributor",
     "description": "Frameworks Contributor",
-    "badges": []
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-11-24" },
+      { "name": "New-Joiner", "lastActive": "2026-11-24" },
+      { "name": "Active-Last-7d", "lastActive": "2026-11-24" }
+    ]
+  },
+  "onchainfiles": {
+    "slug": "onchainfiles",
+    "name": "onchainfiles",
+    "avatar": "https://avatars.githubusercontent.com/onchainfiles",
+    "github": "https://github.com/onchainfiles",
+    "twitter": null,
+    "website": null,
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": "Frameworks Contributor",
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-10-14" }
+    ]
+  },
+  "agentcontrolmap": {
+    "slug": "agentcontrolmap",
+    "name": "agentcontrolmap",
+    "avatar": "https://avatars.githubusercontent.com/agentcontrolmap",
+    "github": "https://github.com/agentcontrolmap",
+    "twitter": null,
+    "website": null,
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": "Frameworks Contributor",
+    "badges": [
+      { "name": "First-Contribution", "assigned": "2026-11-17" },
+      { "name": "New-Joiner", "lastActive": "2026-11-17" },
+      { "name": "Active-Last-30d", "lastActive": "2026-11-17" }
+    ]
   }
 }

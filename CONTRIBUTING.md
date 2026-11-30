@@ -42,27 +42,19 @@ approved, they will periodically be merged into the **main branch** for publicat
 
 ## Ways to contribute
 
-There are several ways to contribute, depending on your preference and the scope of your changes. First, check existing
-PRs or branches to make sure your work has not been previously submitted.
+There are two ways to contribute. Both end the same way: a pull request against `develop`, reviewed by the maintainers
+and the framework's steward before it is merged.
 
-If you are unsure whether your idea is a new page, a section under an existing page, or a whole new framework, open
-an issue or reach out on [Discord](https://discord.gg/securityalliance) before you start writing. We are happy to help
-you scope it.
+- **[In your browser, with the contribution wizard](#1-in-your-browser-with-the-contribution-wizard).** No git and no
+  local setup. Use it to edit existing pages or add new pages to an existing framework.
+- **[With git and GitHub](#2-with-git-and-github).** Fork the repository, edit the files in your own editor, and open
+  the pull request yourself. Use it if you prefer working with git, or to add a whole new framework.
 
-### 1. Quick edits
+### Before you start
 
-- Use the **"Contribute today!"** button at the bottom of any page.
-- Make fixes, formatting, and clarifications, favoring major modifications over just a few grammar mistakes.
-- Changes go through GitHub's web interface without requiring local setup.
-
-> 💡 **On attribution:** we value small fixes, but they will not credit you as an author, reviewer, or fact-checker on
-> the page. Those three roles are for more substantial contributions. Your work still counts: every merged change
-> earns badges on your contributor profile in the [Spotlight Zone](/docs/pages/contribute/spotlight-zone.mdx). For the rules on each
-> role, see [Attribution and contributor roles](#attribution-and-contributor-roles).
-
-### 2. Add a new page or expand an existing one
-
-This covers writing a new page, adding a section to an existing page, or rewriting existing content.
+Check existing PRs or branches to make sure your work has not been previously submitted. If you are unsure whether
+your idea is a new page, a section under an existing page, or a whole new framework, open an issue or reach out on
+[Discord](https://discord.gg/securityalliance) before you start writing. We are happy to help you scope it.
 
 The [`template.mdx`](https://github.com/security-alliance/frameworks/blob/develop/docs/pages/config/template.mdx) is
 the starting point for any new page. It lays out the required sections (key takeaway, intro, the basics, your content,
@@ -78,7 +70,41 @@ sections (## headings), it is covering too much ground in one place. Split it in
 within a framework folder, one page per major angle of the topic. Each sub-page should be
 self-contained enough that a reader can land on it directly without needing to read the others first.
 
-The workflow:
+> 💡 **On attribution:** we value small fixes, but they will not credit you as an author, reviewer, or fact-checker on
+> the page. Those three roles are for more substantial contributions. Your work still counts: every merged change
+> earns badges on your contributor profile in the [Spotlight Zone](/docs/pages/contribute/spotlight-zone.mdx). For the rules on each
+> role, see [Attribution and contributor roles](#attribution-and-contributor-roles).
+
+### 1. In your browser, with the contribution wizard
+
+The [contribution wizard](https://frameworks.securityalliance.org/wizard/) is the easiest way to contribute. You write
+a page like a document, read your changes back, and send them. The wizard turns that into a pull request against
+`develop` under your own GitHub account.
+
+- **Edit an existing page.** Open the [wizard](https://frameworks.securityalliance.org/wizard/) and pick the page you
+  want to change. Make fixes, formatting, and clarifications, favoring meaningful improvements over just a few grammar
+  mistakes. Substantial rewrites work too.
+- **Add a new page.** In the wizard's page list, start a new page in the framework section where it belongs. It opens
+  with the structure of the page template already in place, and the wizard asks for the description, the tags, and
+  the page's position in the sidebar. It adds the sidebar entry with `dev: true` for you.
+- A single suggestion can cover several pages, new or existing.
+- The first time you send, the wizard walks you through two one-time steps on GitHub: forking the repository and
+  allowing the wizard to use that fork. After that, it saves your changes as a Verified commit on a new branch of your
+  fork, opens the pull request, and asks the framework's steward to review it.
+
+The wizard does not create new frameworks yet. For that, see [Add a new framework](#add-a-new-framework) below.
+
+### 2. With git and GitHub
+
+Work on your own fork, edit the MDX files directly, and open the pull request yourself. This covers everything the
+wizard does, plus new frameworks.
+
+**⚠️ Please sign and verify all commits.** If you have unsigned commits, follow the [Fixing unsigned
+commits](#fixing-unsigned-commits) section below to update them.
+
+#### Add a new page or expand an existing one
+
+This covers writing a new page, adding a section to an existing page, or rewriting existing content.
 
 1. **Fork the repository** to your own GitHub account. For how to set up the project locally, see
    [Development environment setup](#development-environment-setup) below.
@@ -107,16 +133,13 @@ The workflow:
 8. Once reviewed and approved, your changes will be merged into `develop`. Periodically, reviewed content from
    `develop` is merged into `main` for the stable site.
 
-**⚠️ Please sign and verify all commits.** If you have unsigned commits, follow the [Fixing unsigned
-commits](#fixing-unsigned-commits) section below to update them.
-
-### 3. Add a new framework
+#### Add a new framework
 
 A framework is a domain of security knowledge with enough depth and structure to warrant its own dedicated space on
 the site, an introduction, a set of pages covering different angles of the topic, and a steward who maintains it over
 time. Adding one is a bigger commitment than a single page, but it is also how the Frameworks grow.
 
-The workflow is the same as [adding a new page](#2-add-a-new-page-or-expand-an-existing-one) above, with these extra
+The workflow is the same as [adding a new page](#add-a-new-page-or-expand-an-existing-one) above, with these extra
 steps at the start:
 
 1. **Create a new folder** at `docs/pages/<your-framework-name>/`. Use kebab-case (only normal dashes, no underscores
