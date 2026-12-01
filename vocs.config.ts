@@ -42,6 +42,7 @@ const config = {
       items: [
         { text: 'Changelog', link: '/changelog' },
         { text: 'Contributing', link: '/contribute/contributing' },
+        { text: 'Contribution wizard', link: 'https://frameworks.securityalliance.org/wizard/' },
         { text: 'Support the project', link: 'https://securityalliance.org/donate' },
       ],
     },

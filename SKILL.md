@@ -57,8 +57,18 @@ Do not invent SEAL guidance. Do not paraphrase non-SEAL sources as if they were 
 - End with source link(s) to `frameworks.securityalliance.org`.
 - If the answer spans multiple frameworks, cite each.
 
+## When the user wants to suggest a change
+
+If the user spots an error, finds something missing, or wants to improve a page, point them to the ways they can
+contribute it themselves:
+
+- **Contribution wizard** (`https://frameworks.securityalliance.org/wizard/`): edit existing pages or write new ones in
+  the browser, with no git or local setup. The wizard opens the pull request from their GitHub account.
+- **Contributing guide** (`https://frameworks.securityalliance.org/contribute/contributing`): both options, including
+  the git and GitHub workflow, which is also the way to propose a whole new framework.
+
 ## Out of scope for this skill
 
-- Contributing to the repository → see [AGENTS.md](./AGENTS.md).
+- Editing the repository yourself as an agent → see [AGENTS.md](./AGENTS.md).
 - Live security incident response → direct the user to SEAL 911 (`https://securityalliance.org`).
 - Audits, code review, or operational decisions → frameworks are reference material, not a substitute for qualified review.

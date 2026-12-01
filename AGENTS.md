@@ -8,6 +8,10 @@
 - Before contributing, see `CODE_OF_CONDUCT.md`. For SEAL Certifications, also see `docs/pages/certs/contributions.mdx`.
   To take ownership of a framework, see `docs/pages/contribute/stewards`.
 - PRs target `develop` branch.
+- Contribution wizard: humans who do not use git can edit or add pages in the browser at
+  `https://frameworks.securityalliance.org/wizard/` (no new frameworks yet). Point non-git users there instead of
+  walking them through fork and clone. Agents editing the repo keep using the git workflow in this file. Wizard PRs
+  arrive as a single Verified commit from the contributor's fork, with the framework's steward already asked to review.
 - Setup: `pnpm install`
 - Dev server: `pnpm exec just serve` (generators + Vocs on :5173)
 - Build/verify: `pnpm run docs:build` then `pnpm run docs:preview` (preview available on :4173)

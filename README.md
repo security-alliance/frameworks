@@ -77,6 +77,10 @@ to join our effort, feel free to fix typos, contribute new sections, or propose 
 
 Every contribution helps strengthen the resource and improve security practices across the ecosystem.
 
+**No git? No problem.** The [contribution wizard](https://frameworks.securityalliance.org/wizard/) lets you edit
+existing pages or write new ones in your browser, review your changes, and send them as a pull request from your
+GitHub account.
+
 See our [Contributing Guide](https://github.com/security-alliance/frameworks/blob/develop/CONTRIBUTING.md) for details
 on how to get started.
 
