@@ -7,14 +7,14 @@ tags:
   - Operations & Strategy
 contributors:
   - role: wrote
-    users: [pinalikefruit]
+    users: [pinalikefruit, Jeon1691]
   - role: reviewed
     users: [Coinspect]
   - role: fact-checked
     users: []
 ---
 
-import { TagList, AttributionList, ContributeFooter } from '../../../components'
+import { TagList, AttributionList, ContributeFooter, Checklist } from '../../../components'
 
 # Account Abstraction Wallets
 
@@ -84,11 +84,51 @@ entities, but users should only interact with trusted and audited Paymasters.
 from a standard EOA. This trade-off between features and cost should be considered, though it can be offset by gas
 sponsorship.
 - **Key Revocation**: If the primary signing key is compromised, the recovery process allows you to swap it out for a
-new one without having to move all assets to a new wallet address.
+new one without having to move all assets to a new wallet address. Keeping the same address does not by itself confirm
+that old keys, enabled modules, or deployments on other networks have been updated—verify the account's active
+authorization state after recovery (see [Verify authorization after recovery](#verify-authorization-after-recovery)).
 - **Advanced Guardian Setups**: For enhanced security, guardian roles can be implemented using **Multi-Party Computation
 (MPC)**. In an MPC-based recovery, guardians hold cryptographic shares that are used collectively to authorize a
 recovery action. This method allows guardians to produce a valid signature through a distributed computation using their
 individual shares, without ever reconstructing a single master key on any device.
+
+### Verify authorization after recovery
+
+Unlike an EOA, where a matching address implies control by the same underlying private key, a smart contract account
+retains its address across key rotations. Completing recovery on one network does not automatically disable secondary
+modules, cancel queued recovery proposals, revoke token allowances, or update the account on other chains. For example,
+[ERC-7579](https://eips.ethereum.org/EIPS/eip-7579#definitions) separates **validators** (which approve transactions,
+and ERC-1271 signatures when the account forwards them) from **executors** (which call the account directly to run
+transactions on its behalf), alongside optional **hooks** and **fallback handlers**; non-ERC-7579 accounts such as
+[Safe](https://docs.safe.global/advanced/smart-account-modules) use implementation-specific module lists and guards.
+For general multisig signer rotation and testing a replacement signer, follow the
+[Signer Rotation Runbook](/multisig-for-protocols/runbooks/signer-rotation#post-transaction).
+
+<Checklist id="verify-authorization-after-recovery">
+- [ ] **Verify active signers independently of the wallet UI** — Account holders must query the account via a verified
+  block explorer or direct RPC node to confirm the chain ID, address, active owners or primary validator, and
+  threshold; wallet front ends can show cached or partial state.
+- [ ] **Inspect enabled modules and session keys** — Account holders must read current on-chain state through the
+  account's supported query methods rather than event history alone (for example, the
+  [ERC-7579 reference bootstrap](https://github.com/erc7579/erc7579-implementation/blob/99cbd34479b9d125651316ff2d92f38611ddf665/src/utils/Bootstrap.sol#L25-L54)
+  installs initial modules directly in storage without emitting `ModuleInstalled`), compare enabled validators,
+  executors, hooks, fallback handlers, and session keys against the intended setup, and uninstall anything unrecognized
+  or unnecessary.
+- [ ] **Check every chain the account uses** — Unless the wallet synchronizes signers cross-chain, account holders
+  must verify every deployed chain where the account exists. Where `eth_getCode` returns `0x` and the same factory
+  exists at the same address, the original `CREATE2` parameters can still deploy the account with the pre-recovery
+  owner—do not receive funds there until the account is deployed and its signers are rotated on that chain.
+- [ ] **Review pending recoveries and guardians** — Account holders should inspect active guardians, recovery
+  thresholds, and any timelocked recovery queue, cancel unexpected requests, and rotate compromised guardians.
+- [ ] **Audit standing token and NFT approvals** — Account holders should review and revoke unnecessary ERC-20, NFT,
+  and Permit2 allowances, which persist across key rotation (see
+  [Token Approval Hygiene](/wallet-security/smart-contract-interaction-security#token-approval-hygiene)).
+</Checklist>
+
+> ⚠️ This checklist applies to smart contract accounts whose signing authority is managed in contract storage. For an
+> EOA delegated under EIP-7702, updating or clearing the delegation does not revoke a compromised underlying private
+> key—see [Using EIP-7702](/wallet-security/signing-and-verification/verifying-7702#checking-an-existing-delegation) and
+> migrate remaining assets to a fresh wallet.
 
 ## Further reading
 
@@ -98,6 +138,10 @@ individual shares, without ever reconstructing a single master key on any device
 - [Secure Multisig Best Practices](/wallet-security/secure-multisig-best-practices): the established alternative to
   guardian-based recovery
 - [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337): the specification behind UserOperations and bundlers
+- [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579): the modular smart account standard defining validators,
+  executors, fallback handlers, and hooks
+- [Signer Rotation Runbook](/multisig-for-protocols/runbooks/signer-rotation#post-transaction): post-rotation
+  verification steps for multisig signers
 
 ---
 
