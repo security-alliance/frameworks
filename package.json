@@ -7,7 +7,7 @@
   "devDependencies": {
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "cspell": "10.5.1",
+    "cspell": "10.5.2",
     "tailwindcss": "4.3.5",
     "vocs": "2.13.0",
     "waku": "1.0.0-rc.5"
