@@ -57,8 +57,8 @@ DAO's tone and format.
 
 ## 3. On-Chain Adoption
 
-Whether you're a DAO or a centralized team, you'll need to publish your adoption on-chain. This ensures your terms are
-publicly visible and enforceable.
+Whether you're a DAO or a centralized team, you'll need to publish your adoption on-chain. This makes your terms
+publicly visible. See Section 1 and Exhibit C of the [V3 agreement](https://github.com/security-alliance/safe-harbor/blob/v3.0/documents/agreement.md#the-agreement).
 
 **If you are NOT doing on-chain via DAO proposal:**
 
@@ -71,11 +71,16 @@ publicly visible and enforceable.
     2. Registering it in the Safe Harbor Registry (this is what matters for whitehats)
 - The DAO proposal should handle **step 2**, while step 1 can be done beforehand by following the guide:
 [SEAL Safe Harbor On-Chain Adoption](/safe-harbor/on-chain-adoption-guide)
-(**IMPORTANT**: Be sure to set the `owner` of the agreement to your DAO address)
+(**IMPORTANT**: Set the agreement owner and registry caller according to the protocol's authorization.)
+
+Replace the example agreement URI and recovery addresses with approved values. Use the
+[pre-registration checks](/safe-harbor/on-chain-adoption-guide#how-on-chain-adoption-works) before registering or
+submitting a proposal. Start with the [Safe Harbor Adoption Generator](https://safeharbor.securityalliance.org/adoption)
+and follow the on-chain guide for V3 deployment.
 
 ## 4. Update Terms of Service & Docs
 
-To ensure all users are informed and legally covered, update your Terms of Service and documentation.
+To inform users, update your Terms of Service and documentation.
 
 ### Terms of Service (TOS)
 
@@ -87,7 +92,7 @@ Add the following language to your TOS:
 > The User hereby acknowledges and agrees to, and consents to be bound by the terms and conditions of, that certain Safe
 > Harbor Agreement for Whitehats, adopted by the Protocol Community on [INSERT DATE HERE] (the "Whitehat Agreement"),
 > available here
-> [https://bafkreiernns2f4nv2uzvwtzjc2jboyivsu2mixz33y3xo7cvtllsuao6jy.ipfs.w3s.link](https://bafkreiernns2f4nv2uzvwtzjc2jboyivsu2mixz33y3xo7cvtllsuao6jy.ipfs.w3s.link),
+> [V3 agreement PDF](https://raw.githubusercontent.com/security-alliance/safe-harbor/c0140d4e7b073bb7560232a615e8a7019bc8fd27/documents/agreement.pdf),
 > as a "User" and member of the "Protocol Community" thereunder. Without limiting the generality of the foregoing:
 >
 > - the User hereby consents to Whitehats attempting Eligible Funds Rescues of any and all Tokens deposited into the
@@ -101,7 +106,9 @@ Add the following language to your TOS:
 > - the User agrees to hold the other Protocol Community Members harmless from any loss, liability or other damages
 > suffered by the User in connection with attempted Eligible Funds Exploits under the Whitehat Agreement.
 
-This is also found in Exhibit D in the legal agreement
+This is also found in Exhibit D of the
+[V3 agreement](https://github.com/security-alliance/safe-harbor/blob/v3.0/documents/agreement.md#the-agreement).
+Replace the example link with a durable link to the exact agreement your protocol adopts.
 
 ### Documentation
 
