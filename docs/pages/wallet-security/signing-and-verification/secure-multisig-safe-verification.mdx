@@ -11,7 +11,7 @@ contributors:
   - role: reviewed
     users: [pinalikefruit, engn33r, ElliotFriedman]
   - role: fact-checked
-    users: []
+    users: [Jeon1691]
 ---
 
 import { TagList, AttributionList, ContributeFooter } from '../../../../components'
@@ -104,7 +104,9 @@ Note: For complex batch transactions that include a delegateCall to multisend, m
 
 The CLI tool pulls the queued transaction from the Safe API for verification. If Safe infrastructure is compromised,
 it's possible the tool will show a hash that matches the UI, but the transaction is still not what you intend to sign.
-However, if you also verify the calldata output by the tool, you can be sure you are signing the correct data.
+However, if you also check the calldata and the gas refund fields (`Base Gas`, `Gas Price`, `Gas Token`,
+`Refund Receiver`) output by the tool against the transaction briefing, you can confirm you are signing the intended
+transaction (see [Common Red Flags](#common-red-flags)).
 
 **Interactive mode** (no Safe API dependency): Use `--interactive` to enter all transaction details manually. Note that
 in interactive mode the tool does not decode the calldata, so it's important to perform the calldata verification in
@@ -115,7 +117,8 @@ step 5.
 1. Navigate to OpenZeppelin Safe Utils
 2. Enter Safe address (checksummed)
 3. Select network and enter nonce
-4. Review generated hashes and decoded calldata
+4. Review generated hashes, decoded calldata, and the gas refund fields (`BaseGas`, `GasPrice`, `GasToken`,
+   `RefundReceiver`) in the transaction details
 
 Important: Both tools require checksummed addresses.
 
@@ -134,7 +137,8 @@ Important: Both tools require checksummed addresses.
 ### 5) Calldata Review
 
 Hash verification confirms you are signing the right transaction (the one that was proposed), but the hash alone does
-not tell you what the transaction actually does. You need to decode the calldata to understand the on-chain action.
+not tell you what the transaction actually does. You need to decode the calldata and check the gas refund fields to
+understand the on-chain action.
 Never sign a transaction you do not understand.
 
 #### How Calldata Works
@@ -174,6 +178,12 @@ decoded and reviewed.
   asset), the contract is not behaving as its interface claims. The Bybit theft worked this way at the contract level:
   an unverified contract on Etherscan whose calldata decoded to a benign-looking operation while it actually executed
   something else. Always reconcile the decoded calldata against the simulated effect before signing.
+- **Unexpected gas refund parameters**: `gasPrice` should be `0` unless the briefing approves an executor refund. Treat
+  any non-zero `gasPrice`, `baseGas`, `gasToken`, or `refundReceiver` as a red flag. When `gasPrice` is above zero, the
+  [Safe contract](https://github.com/safe-global/safe-smart-account/blob/bf943f80fec5ac647159d26161446ac5d716a294/contracts/Safe.sol#L207-L248)
+  pays `(gasUsed + baseGas) × gasPrice` to `refundReceiver`, or to `tx.origin` if it is unset. ETH refunds cap
+  `gasPrice` at the transaction's gas price, but nothing checks `baseGas` against real gas use, and ERC-20 `gasToken`
+  refunds have no cap at all. Either way, these fields can move funds that the calldata never shows.
 
 ### Tool Diversity Recommendation
 
