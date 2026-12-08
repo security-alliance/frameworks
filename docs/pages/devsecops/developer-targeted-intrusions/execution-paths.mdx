@@ -75,6 +75,9 @@ application files:
 Run an install with scripts disabled only as an inspection step where the package manager supports it. This does not
 make the dependency safe: later builds, imports, or application startup may execute code that an install-script flag
 does not cover.
+On npm 11 and earlier, `--ignore-scripts` and `ignore-scripts=true` also do not stop the `prepare` script of a dependency installed
+from git; npm 12 skips it ([npm/pacote#486](https://github.com/npm/pacote/pull/486)). Check `package.json` and the lockfile for `git+`,
+`github:` and similar specs before that install, since git dependencies can be transitive.
 
 ## Git retrieval and checkout
 
