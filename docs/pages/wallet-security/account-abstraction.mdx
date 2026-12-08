@@ -1,6 +1,6 @@
 ---
 title: "Account Abstraction Wallets | Security Alliance"
-description: "ERC-4337 Account Abstraction wallets: social recovery, gas sponsorship, batch transactions, and customizable security policies"
+description: "Secure ERC-4337 Account Abstraction wallets: configure guardian thresholds, verify factories and EntryPoints, audit modules, and check post-recovery state."
 tags:
   - Engineer/Developer
   - Security Specialist
@@ -24,124 +24,134 @@ import { TagList, AttributionList, ContributeFooter, Checklist } from '../../../
 > 🔑 **Key Takeaway**: Account abstraction adds programmable controls and recovery options—and new attack surfaces.
 > Threat-model guardians, modules, and session keys before relying on them.
 
-## User Profile
+Smart contract accounts define transaction authorization and execution in on-chain contract code. Because control can
+live in owners, guardians, modules, and proxy implementations across multiple chains, securing these wallets requires
+checks that do not apply to standard Externally Owned Accounts (EOAs).
 
-Advanced users, developers, and organizations interested in programmable security, customizable transaction rules, and
-moving beyond the limitations of standard Externally Owned Accounts (EOAs) to eliminate single points of failure like
-seed phrase loss.
+## User profile
 
-## Primary Goal
+Advanced users, developers, and organizations adopting smart contract accounts for programmable transaction policies,
+key recovery, or gas abstraction instead of relying on a single EOA private key.
 
-To leverage the power of smart contracts at the account level, enabling features like social recovery, gas sponsorship,
-batch transactions, and flexible security policies that are not possible with an EOA.
+## Primary goal
 
-## Core Concept: ERC-4337
+Configure and operate smart contract accounts safely so programmable features—such as social recovery, session keys,
+batched execution, and gas sponsorship—do not introduce unmonitored takeover or lockout paths.
 
-Account Abstraction (AA) turns a user's account into a smart contract, making it programmable. Instead of being
-controlled directly by a single private key, the account's logic is defined by its code. This is achieved through
-**ERC-4337**, a standard that enables AA without requiring changes to the core Ethereum protocol. It introduces a
-higher-level pseudo-transaction system with several key components:
+## Core concept: ERC-4337
 
-- **Smart Contract Account**: The user's wallet itself is a smart contract, containing custom logic for validating
-transactions.
-- **UserOperation**: A data structure that bundles the user's intent, calldata, and signature. This object is sent to a
-dedicated, alternative mempool.
-- **Bundlers**: Specialized nodes that package multiple `UserOperation` objects from the mempool into a single
-transaction and submit it to the `EntryPoint` contract.
-- **EntryPoint**: A singleton smart contract that acts as the central orchestrator. It verifies and executes the bundled
-`UserOperations`, ensuring that accounts and paymasters have sufficient funds to pay for gas.
-- **Paymasters**: Optional smart contracts that can sponsor gas fees on behalf of the user, enabling gasless
-transactions for the end-user or allowing fees to be paid in ERC-20 tokens.
+Account Abstraction (AA) replaces direct EOA private-key control with smart contract code that defines how transactions
+are authorized and executed. **ERC-4337** implements this without protocol-level changes using six core components:
 
-## Key Benefits & Features
+- **Smart Contract Account**: A smart contract wallet whose code enforces authorization (`validateUserOp`) and execution
+  rules.
+- **Factory**: A contract that deploys smart contract accounts on demand using deterministic `CREATE2` deployment,
+  allowing users to compute a **counterfactual address** before on-chain deployment.
+- **UserOperation**: A request containing sender, nonce, calldata, gas limits, `signature`, and optional `initCode`
+  (factory address plus factory calldata) or paymaster fields, submitted to an alternative mempool.
+- **Bundlers**: Nodes that simulate, batch, and submit `UserOperation` objects to the `EntryPoint` contract in a single
+  on-chain transaction.
+- **EntryPoint**: A canonical singleton contract (versioned and deployed per network) that calls `validateUserOp`,
+  settles native gas fees, and invokes execution for bundled `UserOperation` objects.
+- **Paymasters**: Optional contracts that validate sponsorship conditions and pay native gas from their `EntryPoint`
+  deposit, optionally reimbursing themselves in ERC-20 tokens.
 
-- **Enhanced Security**:
-  - **Social Recovery**: Mitigate the risk of losing a primary key by designating trusted "guardians" (other accounts or
-  devices) who can collectively approve an account recovery.
-  - **Customizable Policies**: Implement robust security rules directly into the wallet, such as daily spending limits,
-  whitelisting trusted contracts, or requiring multisig confirmation for transactions over a certain value.
+## Key benefits and features
 
-- **Improved User Experience**:
-  - **Gasless Transactions**: Enjoy a smoother experience where dApps can sponsor gas fees, or pay for transactions
-  using ERC-20 tokens instead of needing the chain's native asset (e.g., ETH).
-  - **Simplified Interactions**: Perform complex, multi-step actions (like `approve` and `swap`) in a single, atomic
-  transaction, reducing clicks and potential points of failure.
+- **Programmable security**:
+  - **Social recovery**: Designate guardian accounts that can replace a lost or compromised signing key when a defined
+    threshold agrees.
+  - **Enforced policies**: Restrict transactions at the contract level with spending limits, contract allowlists,
+    time-bounded session keys, or multisig thresholds for high-value actions.
+- **Operational flexibility**:
+  - **Gas abstraction**: Sponsor gas fees through a paymaster or reimburse fees in ERC-20 tokens instead of holding the
+    network's native gas asset.
+  - **Atomic batching**: Combine dependent calls (such as `approve` and `swap`) in a revert-on-failure batch so they
+    succeed or revert together; still approve only the exact amount the swap spends.
 
-## Security Considerations & Best Practices
+## Security considerations and best practices
 
-- **Smart Contract Risk**: The security of an AA wallet is entirely dependent on the quality and security of its
-underlying smart contract code. Bugs or vulnerabilities in the account's implementation can lead to a total loss of
-funds. **Thorough audits of the account logic are non-negotiable.**
-- **Guardian Selection and Security**: The strength of the social recovery model depends on the security and
-independence of the guardians. They should be diverse and not susceptible to a single common threat.
-- **EntryPoint Centralization**: The `EntryPoint` contract is a central trust point for the entire ERC-4337 ecosystem. A
-vulnerability in the official `EntryPoint` could have widespread consequences. Use only the canonical, heavily audited
-`EntryPoint` contract.
-- **Paymaster and Factory Security**: Malicious or poorly coded Paymasters and Factories can introduce DoS vectors or
-other risks. The ERC-4337 standard includes a reputation system and staking mechanisms to throttle or ban misbehaving
-entities, but users should only interact with trusted and audited Paymasters.
-- **Gas Overhead**: The added logic in a smart contract account means that transactions can be more expensive than those
-from a standard EOA. This trade-off between features and cost should be considered, though it can be offset by gas
-sponsorship.
-- **Key Revocation**: If the primary signing key is compromised, the recovery process allows you to swap it out for a
-new one without having to move all assets to a new wallet address. Keeping the same address does not by itself confirm
-that old keys, enabled modules, or deployments on other networks have been updated—verify the account's active
-authorization state after recovery (see [Verify authorization after recovery](#verify-authorization-after-recovery)).
-- **Advanced Guardian Setups**: For enhanced security, guardian roles can be implemented using **Multi-Party Computation
-(MPC)**. In an MPC-based recovery, guardians hold cryptographic shares that are used collectively to authorize a
-recovery action. This method allows guardians to produce a valid signature through a distributed computation using their
-individual shares, without ever reconstructing a single master key on any device.
+- **Smart contract risk**: Bugs in account logic, installed modules, or upgrade paths can allow fund drains or permanent
+  lockout. Before deployment, developers must audit the exact release version, enabled modules, and upgrade mechanisms.
+  Before funding an account, account holders must verify that the deployed contract, including a proxy's live
+  implementation, matches the audited release, confirm the initialized owners, threshold, and modules, and check who
+  holds upgrade authority. Prefer wallets whose vendor upgrade path sits behind a multisig and timelock.
+- **Guardian selection and security**: A recovery threshold `M` above `N/2` prevents minority takeover, while `N - M`
+  guardians can be lost without lockout. Use **2-of-3** for personal balances (tolerates one lost guardian; one
+  compromised guardian cannot recover) or **3-of-5** for higher-value or team accounts (tolerates two losses; requires
+  three colluding guardians), and avoid `1-of-N` and `N-of-N` setups. Assign guardians across independent devices,
+  distinct accounts, and separate backup and communication channels so one compromised phone, cloud backup, or email
+  account cannot meet the quorum.
+- **Recovery timelock and monitoring**: Set the recovery timelock longer than your tested response time, alert on
+  recovery-initiation events, and keep a cancellation role that stays available if the primary key is lost or
+  compromised.
+- **EntryPoint verification**: A custom or misconfigured `EntryPoint` can bypass validation checks or block execution.
+  Before funding an ERC-4337 account, confirm its configured `EntryPoint` matches the canonical audited deployment from
+  [eth-infinitism/account-abstraction](https://github.com/eth-infinitism/account-abstraction) for that version and
+  network.
+- **Factory, paymaster, and gas fallback**: An unverified factory can deploy unexpected code, and an underfunded or
+  throttled paymaster can block time-sensitive transactions. Before funding a counterfactual address, verify the factory
+  address against the wallet provider's official deployment list and recompute the address with the factory's
+  prediction method and the intended initializer and salt. Use only audited paymasters and review requested ERC-20
+  approvals or fee caps before signing. Keep enough native gas token in the account (or its `EntryPoint` deposit) to run
+  a tested recovery or withdrawal without a paymaster.
+- **Key revocation**: Recovery replaces the primary signing key while keeping the same account address; verify the full
+  on-chain authorization state afterward (see
+  [Verify authorization after recovery](#verify-authorization-after-recovery)).
+- **MPC-based guardian setups**: A Multi-Party Computation (MPC) guardian appears on-chain as one guardian address; its
+  internal `t-of-n` share threshold is invisible on-chain. Generate shares with Distributed Key Generation (DKG) across
+  separate devices or operators, choose a share threshold that tolerates at least one lost share, and check that cloud
+  backups or export paths do not recreate a single point of failure. If `t` or more shares may have leaked, share
+  refresh cannot contain the compromise; replace the guardian on-chain.
 
 ### Verify authorization after recovery
 
-Unlike an EOA, where a matching address implies control by the same underlying private key, a smart contract account
-retains its address across key rotations. Completing recovery on one network does not automatically disable secondary
-modules, cancel queued recovery proposals, revoke token allowances, or update the account on other chains. For example,
-[ERC-7579](https://eips.ethereum.org/EIPS/eip-7579#definitions) separates **validators** (which approve transactions,
-and ERC-1271 signatures when the account forwards them) from **executors** (which call the account directly to run
-transactions on its behalf), alongside optional **hooks** and **fallback handlers**; non-ERC-7579 accounts such as
-[Safe](https://docs.safe.global/advanced/smart-account-modules) use implementation-specific module lists and guards.
-For general multisig signer rotation and testing a replacement signer, follow the
+Keeping the same address after recovery never proves that previous authorization was revoked. For multisig
+signer-rotation steps and testing a replacement signer, see the
 [Signer Rotation Runbook](/multisig-for-protocols/runbooks/signer-rotation#post-transaction).
 
 <Checklist id="verify-authorization-after-recovery">
-- [ ] **Verify active signers independently of the wallet UI** — Account holders must query the account via a verified
-  block explorer or direct RPC node to confirm the chain ID, address, active owners or primary validator, and
-  threshold; wallet front ends can show cached or partial state.
-- [ ] **Inspect enabled modules and session keys** — Account holders must read current on-chain state through the
-  account's supported query methods rather than event history alone (for example, the
-  [ERC-7579 reference bootstrap](https://github.com/erc7579/erc7579-implementation/blob/99cbd34479b9d125651316ff2d92f38611ddf665/src/utils/Bootstrap.sol#L25-L54)
-  installs initial modules directly in storage without emitting `ModuleInstalled`), compare enabled validators,
-  executors, hooks, fallback handlers, and session keys against the intended setup, and uninstall anything unrecognized
-  or unnecessary.
-- [ ] **Check every chain the account uses** — Unless the wallet synchronizes signers cross-chain, account holders
-  must verify every deployed chain where the account exists. Where `eth_getCode` returns `0x` and the same factory
-  exists at the same address, the original `CREATE2` parameters can still deploy the account with the pre-recovery
-  owner—do not receive funds there until the account is deployed and its signers are rotated on that chain.
-- [ ] **Review pending recoveries and guardians** — Account holders should inspect active guardians, recovery
-  thresholds, and any timelocked recovery queue, cancel unexpected requests, and rotate compromised guardians.
-- [ ] **Audit standing token and NFT approvals** — Account holders should review and revoke unnecessary ERC-20, NFT,
-  and Permit2 allowances, which persist across key rotation (see
+
+- [ ] **Verify active signers off the user interface (UI)**: Query the account on a verified block explorer or Remote
+  Procedure Call (RPC) node to confirm the chain ID, address, owners or primary validator, and threshold, and that the
+  old credential is removed. Wallet front ends can show cached or partial state.
+- [ ] **Inspect enabled modules and session keys**: Read current on-chain state rather than event logs, because initial
+  deployment can install modules without emitting `ModuleInstalled` events. Compare
+  [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579#definitions) validators, executors, hooks, and fallback handlers,
+  or [Safe](https://docs.safe.global/advanced/smart-account-modules) modules and guards, plus session keys, against the
+  intended setup and remove anything unrecognized or unused.
+- [ ] **Check every chain the account uses**: Verify authorization on each deployed chain separately. Do not deposit
+  funds on a chain where `eth_getCode` returns `0x`: the original `CREATE2` inputs can still deploy the account with the
+  pre-recovery owner. Deploy and rotate signers there first.
+- [ ] **Check pending recoveries and guardians**: Inspect active guardians, recovery thresholds, and any timelocked
+  recovery queue. Cancel unexpected requests and remove unrecognized or compromised guardians.
+- [ ] **Revoke unneeded token approvals**: Review and revoke ERC-20, Permit2, and non-fungible token (NFT) approvals you
+  no longer need; they persist across key rotation (see
   [Token Approval Hygiene](/wallet-security/smart-contract-interaction-security#token-approval-hygiene)).
+
 </Checklist>
 
-> ⚠️ This checklist applies to smart contract accounts whose signing authority is managed in contract storage. For an
-> EOA delegated under EIP-7702, updating or clearing the delegation does not revoke a compromised underlying private
-> key—see [Using EIP-7702](/wallet-security/signing-and-verification/verifying-7702#checking-an-existing-delegation) and
-> migrate remaining assets to a fresh wallet.
+> ⚠️ This checklist applies to smart contract accounts with no protocol-level EOA private key for the account address.
+> For an EOA delegated under EIP-7702, that underlying private key retains protocol-level authority even when signers
+> are stored on-chain; see
+> [Using EIP-7702](/wallet-security/signing-and-verification/verifying-7702#checking-an-existing-delegation) and migrate
+> remaining assets to a new wallet if the underlying EOA key may be compromised.
 
 ## Further reading
 
 - [Wallet Security overview](/wallet-security/overview): how the pages of this framework fit together
 - [Using EIP-7702](/wallet-security/signing-and-verification/verifying-7702): the delegation path that brings this to
   existing EOAs
-- [Secure Multisig Best Practices](/wallet-security/secure-multisig-best-practices): the established alternative to
-  guardian-based recovery
-- [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337): the specification behind UserOperations and bundlers
-- [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579): the modular smart account standard defining validators,
-  executors, fallback handlers, and hooks
+- [Secure Multisig Best Practices](/wallet-security/secure-multisig-best-practices): multisig operational controls that
+  can complement or serve as an alternative to guardian-based recovery
 - [Signer Rotation Runbook](/multisig-for-protocols/runbooks/signer-rotation#post-transaction): post-rotation
   verification steps for multisig signers
+- [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337): the specification behind `UserOperation` objects, bundlers, and
+  `EntryPoint`
+- [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579): the modular smart account standard defining validators,
+  executors, fallback handlers, and hooks
+- [ERC-7579 reference bootstrap](https://github.com/erc7579/erc7579-implementation/blob/99cbd34479b9d125651316ff2d92f38611ddf665/src/utils/Bootstrap.sol#L25-L54):
+  example of initial modules written directly to storage without emitting `ModuleInstalled`
 
 ---
 
