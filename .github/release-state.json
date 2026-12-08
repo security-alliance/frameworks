@@ -1,5 +1,5 @@
 {
   "_comment": "Bookkeeping for the release workflows. 'changelog_base' is the commit on develop that the last release covered up to; the next changelog is generated from that commit to develop's tip. Updated automatically by .github/workflows/release-prepare.yml. Edit by hand only to correct a bad range.",
   "version": "v0.0.4",
-  "changelog_base": "c80ddb3c041e478a99e304f14766f03b5d28edb0"
+  "changelog_base": "cf8c9335a9af44b7bf3cc322f61231b7f35f866e"
 }

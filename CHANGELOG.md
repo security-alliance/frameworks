@@ -22,6 +22,7 @@ All notable changes to the Security Frameworks are documented here.
 
 - Chore: add wizard to contribution guidelines + sync badges ([#705](https://github.com/security-alliance/frameworks/pull/705)) by @scode2277
 - Monthly main branch update ([#686](https://github.com/security-alliance/frameworks/pull/686)) by @scode2277
+- Add "reposting" to wordlist by @scode2277
 
 ## 0.0.3 (2026-11-11)
 
