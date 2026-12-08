@@ -2,6 +2,27 @@
 
 All notable changes to the Security Frameworks are documented here.
 
+## 0.0.4 (2026-12-08)
+
+### New content
+
+- Add WalletInsights to wallet security resources ([#688](https://github.com/security-alliance/frameworks/pull/688)) by @walletinsights
+- docs(awareness): add Coinspect Wallet Security Ranking ([#694](https://github.com/security-alliance/frameworks/pull/694)) by @sofiabobadilla
+- docs(community-management): update Discord ([#698](https://github.com/security-alliance/frameworks/pull/698)) by @NFTDreww
+- Link a hardware wallet incident tracker from the reputation check ([#695](https://github.com/security-alliance/frameworks/pull/695)) by @walletinsights
+- docs(guides): update Twitter/X Security ([#707](https://github.com/security-alliance/frameworks/pull/707)) by @NFTDreww
+- docs(devsecops): --ignore-scripts misses git dependencies on npm 10 ([#706](https://github.com/security-alliance/frameworks/pull/706)) by @cryptostrapon
+
+### Updated content
+
+- Docs/supply chain maven lockfile ([#693](https://github.com/security-alliance/frameworks/pull/693)) by @sofiabobadilla
+- docs(guides): update Discord Security ([#697](https://github.com/security-alliance/frameworks/pull/697)) by @NFTDreww
+
+### Other
+
+- Chore: add wizard to contribution guidelines + sync badges ([#705](https://github.com/security-alliance/frameworks/pull/705)) by @scode2277
+- Monthly main branch update ([#686](https://github.com/security-alliance/frameworks/pull/686)) by @scode2277
+
 ## 0.0.3 (2026-11-11)
 
 ### New content
