@@ -137,9 +137,9 @@ Important: Both tools require checksummed addresses.
 ### 5) Calldata Review
 
 Hash verification confirms you are signing the right transaction (the one that was proposed), but the hash alone does
-not tell you what the transaction actually does. You need to decode the calldata and check the gas refund fields to
-understand the on-chain action.
-Never sign a transaction you do not understand.
+not tell you what the transaction actually does. You still need to decode and review the calldata to understand the
+on-chain action. In addition, check the gas refund fields, which can move funds that the calldata does not show (see
+[Common Red Flags](#common-red-flags)). Never sign a transaction you do not understand.
 
 #### How Calldata Works
 
