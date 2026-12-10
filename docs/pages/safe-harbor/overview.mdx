@@ -1,6 +1,6 @@
 ---
 title: "SEAL Whitehat Safe Harbor | SEAL"
-description: "Pre-authorize whitehats to rescue funds during DeFi exploits. Legal protection for protocols and researchers. Adopted by Uniswap, Balancer & 68B+ TVL."
+description: "Pre-authorize whitehats to rescue funds during DeFi exploits. Legal protection for protocols and researchers. Adopted by Uniswap, Balancer & $37B+ TVL."
 tags:
   - SEAL/Initiative
   - Protocol
@@ -27,8 +27,8 @@ import { TagList, AttributionList, ContributeFooter } from "../../../components"
   alt="SEAL Whitehat Safe Harbor logo - DeFi exploit protection framework"
 />
 
-> 🔑 **Key Takeaway**: Safe Harbor lets protocols pre-authorize whitehats to rescue funds during *active* exploits under
-> defined scope and rules. It is not a substitute for bug bounties or pre-exploit responsible disclosure.
+> 🔑 **Key Takeaway**: Safe Harbor lets protocols pre-authorize whitehats to rescue funds during active or imminent exploits
+> under defined scope and rules. It is not a substitute for bug bounties or pre-exploit responsible disclosure.
 
 <div align="center">
   <video controls width="600" preload="none">
@@ -71,13 +71,13 @@ By adopting Safe Harbor, protocols allow:
 
 ### Who's adopted Safe Harbor
 
-> Safe Harbor is already protecting $68B+ in assets across leading DeFi protocols. It has been adopted by 20+ protocols.
+> Safe Harbor is already protecting $37B+ in assets across leading DeFi protocols. It has been adopted by 34 protocols.
 > Current adopters include Uniswap, Aave, Pendle, PancakeSwap, Balancer, Silo Finance, Zksync, and more. See the
 > [full up-to-date list](https://safeharbor.securityalliance.org/).
 
-| <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Uniswap_logo.png" alt="Uniswap - Safe Harbor adopter" width="100" /> | <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Pendle_logo.png" alt="Pendle - Safe Harbor adopter" width="100" /> |                                 <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Zksync_logo.png" alt="zkSync - Safe Harbor adopter" width="100" />                                 | <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Balancer_logo.png" alt="Balancer - Safe Harbor adopter" width="100" /> |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|                                    **Uniswap** <br/> [Gov Proposal](https://www.tally.xyz/gov/uniswap/proposal/79)                                     |                                                          **Pendle** <br/> Non-DAO Adoption                                                           | **zkSync** <br/> [Gov Proposal](https://www.tally.xyz/gov/zksync/proposal/35395412545014978447594654620386134175315194219985614464693911512436668500487?govId=eip155:324:0x496869a7575A1f907D1C5B1eca28e4e9E382afAb) |   **Balancer** <br/> [Gov Proposal](https://snapshot.box/#/s:balancer.eth/proposal/0x8c3fd2550184ec28653c46e959782f1a3127ca8aa6a5652494a9c29ad77d9b55)   |
+| <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Uniswap_logo.png" alt="Uniswap - Safe Harbor adopter" width="100" /> | <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Pendle_logo.png" alt="Pendle - Safe Harbor adopter" width="100" /> |                                       <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Zksync_logo.png" alt="ZKsync Era txBridge - Safe Harbor adopter" width="100" />                           | <img src="https://frameworks-static.s3.us-east-2.amazonaws.com/images/safe-harbor/Balancer_logo.png" alt="Balancer - Safe Harbor adopter" width="100" /> |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                    **Uniswap** <br/> [Gov Proposal](https://www.tally.xyz/gov/uniswap/proposal/79)                                     |                                                          **Pendle** <br/> Non-DAO Adoption                                                           | **ZKsync Era txBridge** <br/> [Gov Proposal](https://www.tally.xyz/gov/zksync/proposal/35395412545014978447594654620386134175315194219985614464693911512436668500487?govId=eip155:324:0x496869a7575A1f907D1C5B1eca28e4e9E382afAb) |   **Balancer** <br/> [Gov Proposal](https://snapshot.box/#/s:balancer.eth/proposal/0x8c3fd2550184ec28653c46e959782f1a3127ca8aa6a5652494a9c29ad77d9b55)   |
 
 ## How Safe Harbor Protects Your Protocol
 
@@ -86,20 +86,17 @@ By adopting Safe Harbor, protocols allow:
 - **Whitehats act only during active exploits:** Safe Harbor **only** applies when an exploit is already in progress or
   imminent - e.g., in the mempool, or after initial funds have been drained. It's *not* for bug bounty reports, and it
   does not protect blackhats. Only whitehats who rescue funds without initiating the exploit are covered.
-- **Funds are returned, bounty is automatic:** Whitehats must send rescued funds to your official recovery addresses
-  within 72 hours. Bounties are enforceable and pre-defined - no negotiation, no chaos.
+- **Funds are returned under the agreement:** Bounty percentage, cap, and retention terms vary by agreement.
 
 **Other key protections:**
 
 - You can choose to allow anonymous whitehats or require KYC.
 - Whitehats must follow established guidelines for responsible intervention
 - You define exactly which contracts, and chains are protected.
-- The agreement is only valid if funds are returned and the protocol's rules are followed
 
 ## How to Adopt Safe Harbor (3 Options)
 
-Adopting Safe Harbor is fast, simple, and works whether you're a DAO or a centralized team. You can complete the whole
-process in under an hour.
+Adopting Safe Harbor is fast, simple, and works whether you're a DAO or a centralized team.
 
 Here are a few options:
 
@@ -118,6 +115,9 @@ For teams that want to do it themselves, we provide a clear step-by-step guide, 
 definitions, template DAO proposals, and on-chain registration instructions.
 
 → [View the Self-Adoption Guide](/safe-harbor/self-adoption-guide)
+
+See the [Safe Harbor Adoption Generator](https://safeharbor.securityalliance.org/adoption) and
+[V3 deployment tools](/safe-harbor/on-chain-adoption-guide).
 
 ### 3. Adopt Through a Third-Party Provider
 
@@ -148,11 +148,12 @@ scope, and your protocol is protected.
   events
 - [Wallet Security](/wallet-security/overview): recovery address and multisig hardening guidance
 
-### Proven results: whitehats have recovered $150M+
+<div id="proven-results-whitehats-have-recovered-150m" />
+
+### Proven results: whitehats have recovered $8M+
 
 > 💡 [SEAL911](/incident-management/playbooks/seal-911-war-room-guidelines) and the broader whitehat community have
-> already helped protocols recover over $150M from live attacks - proving that fast, responsible intervention is
-> possible.
+> helped protocols recover funds from live attacks.
 
 ## FAQ
 
@@ -169,18 +170,17 @@ disclosure can prevent fund loss.
 <details>
 <summary>How is it different than a Bug Bounty?</summary>
 
-Bug bounties reward whitehats for responsibly disclosing vulnerabilities *before* they're exploited. Safe Harbor kicks
-in *after* an exploit is underway - when there's no time for disclosure, and whitehats need legal cover to intervene and
-recover funds in real time.
+Bug bounties reward whitehats for responsibly disclosing vulnerabilities *before* they're exploited. Safe Harbor
+applies to qualifying active or imminent exploits when normal disclosure would be insufficient to protect the funds.
 
 </details>
 
 <details>
 <summary>What are the risks?</summary>
 
-There is little to no risk. The status quo is that the protocol is hacked and the hacker gets 100% of the funds. But
-with Safe Harbor, we unlock the upside of whitehats stepping in and rescuing funds. So the worst case scenario is the
-status quo, while the best case scenario is all funds are rescued by the protocol.
+With Safe Harbor, we unlock the upside of whitehats stepping in and rescuing funds. Attempted rescues can also result in
+lost or frozen funds, as described in Exhibits D and E of the
+[V3 agreement](https://github.com/security-alliance/safe-harbor/blob/v3.0/documents/agreement.md#the-agreement).
 
 Whitehats only receive protection if they follow every requirement. If no exploit happens, nothing changes. If they do
 not follow Safe Harbor, they're a blackhat
@@ -190,8 +190,9 @@ not follow Safe Harbor, they're a blackhat
 <details>
 <summary>Can DAOs adopt it?</summary>
 
-Yes. Safe Harbor was built with DAOs in mind. No legal entity is required - just a governance vote and public on-chain
-registration. Many protocols who have adopted are DAOs (ex: Uniswap, Balancer, Zksync)
+Yes. Safe Harbor was built with DAOs in mind. No legal entity is required. DAOs can adopt through governance approval
+and [public on-chain registration](/safe-harbor/on-chain-adoption-guide). Many protocols who have adopted are DAOs
+(ex: Uniswap, Balancer, Zksync)
 
 </details>
 
@@ -216,8 +217,9 @@ KYC requirements), the agreement becomes binding. No signatures or formal negoti
 <details>
 <summary>Do we need to sign a legal contract (like DocuSign)?</summary>
 
-Nope. Safe Harbor uses on-chain registration and public adoption details - no signatures or lawyers required. If you're
-a DAO, a governance vote is enough.
+DAOs use governance approval and public on-chain registration. Security teams adopting under Exhibit C of the
+[V3 agreement](https://github.com/security-alliance/safe-harbor/blob/v3.0/documents/agreement.md#the-agreement) must sign
+and publish their adoption contract.
 
 </details>
 
@@ -230,8 +232,7 @@ exploit. If someone initiates a hack and then tries to "rescue" the funds with a
 a blackhat - **no bounty, no legal protection, and fully liable**.
 
 To reduce this risk even further, we recommend protocols set their Safe Harbor bounty cap **at or below** their existing
-bug bounty. This way, there's no financial incentive to attempt an exploit - it's easier, safer, and more profitable to
-report the bug through your standard disclosure process than to fake a whitehat rescue under legal risk.
+bug bounty. Actual payouts depend on the terms of each program.
 
 </details>
 

@@ -30,7 +30,7 @@ Below is an explanation of each term with tips and best practices.
 
 ## 1. Asset Recovery Address
 
-The address where whitehats must return rescued funds after an exploit.
+The chain-specific address for returning Returnable Assets, subject to any permitted bounty retention.
 
 **Tips:**
 
@@ -40,27 +40,27 @@ The address where whitehats must return rescued funds after an exploit.
 
 ## 2. Security Contact
 
-The person or team whitehats must notify after completing a rescue.
+The person or team listed for rescue notifications.
 
 **Tips:**
 
 - Provide multiple points of contact (email, Signal, Telegram) for redundancy.
-- Make sure these methods of notification are checked in case of an active exploit. Whitehats should reach out within 6
-hours of a rescue
+- Make sure these methods of notification are checked in case of an active exploit. See the
+  [Whitehat Rescue Guide](/safe-harbor/whitehat#post-intervention) for notice requirements.
 
 ## 3. Assets Under Scope
 
-The on-chain contracts or accounts that whitehats can legally interact with under Safe Harbor.
+The on-chain contracts or accounts included in the agreement's scope.
 
 **Chain IDs (CAIP-2 format):**
 
-V3 uses CAIP-2 chain identifiers (e.g., `eip155:1` for Ethereum, `eip155:137` for Polygon).
+Use CAIP-2 chain identifiers (e.g., `eip155:1` for Ethereum, `eip155:137` for Polygon).
 
 **Scope Options:**
 
 - **All:** Covers the listed address and all child contracts, both existing and future.
-- **ExistingOnly:** Covers the address and child contracts deployed before adoption.
-- **FutureOnly:** Covers the address and child contracts deployed after adoption.
+- **ExistingOnly:** Covers the address and its child contracts deployed before the applicable `adoptSafeHarbor` call.
+- **FutureOnly:** Covers the address and its child contracts deployed after that call.
 - **None:** Covers only the listed address.
 
 **Examples:**
@@ -74,8 +74,11 @@ contracts.
 **Tips:**
 
 - If your protocol deploys many contracts, include your deployer address EOA/Multisig/Governance Addresses with All.
-This avoids the need for updates.
-- Keep this list current - if you launch new deployments and they aren't covered, whitehats can't legally intervene.
+- Review scope when you deploy on a new chain or use a different deployer. Before running the
+  [V3 scope expansion script](https://github.com/security-alliance/safe-harbor/blob/v3.0/registry-contracts/script/AddChains.s.sol),
+  set `ADD_CHAINS_JSON_PATH` to a protocol-specific file and replace all sample values. Verify the target agreement,
+  owner, and every chain ID, recovery address, account address, and child contract scope.
+  The script calls `addChains`. `addOrSetChains` replaces existing entries. Check the result with `getDetails()`.
 
 ## 4. Bounty Terms
 
@@ -83,19 +86,16 @@ Defines how whitehats are rewarded for successful intervention.
 
 ### 4.1 Bounty Calculation
 
-FYI,, the formula to determine the bounty payout to the whitehats is:
-
-`bounty = min(bountyPercentage × recoveredAmount, bountyCapUSD)`
-
-Predefining this ensures no post-hack negotiation and prevents delays.
+Each agreement sets its own percentage and caps. See Section 3.2 of the V3 agreement for the calculation based on
+the USD value of Returnable Assets, the individual cap, and any aggregate cap.
 
 ### 4.2 Bounty Percentage
 
-The percentage of recovered funds that a whitehat receives.
+The percentage applied to the USD value of Returnable Assets under Section 3.2.
 
 **Recommendation:**
 
-- 10% is standard in the industry.
+- The agreement summary recommends 10%. Each adopter sets its own percentage.
 - Set equal to your bug bounty program's critical exploit payout percentage
 
 ### 4.3 Bounty Cap (USD)
@@ -104,23 +104,23 @@ The maximum bounty amount for a single whitehat, in USD.
 
 **Recommendation:**
 
-- Match or set equal to your bug bounty program's max payout to avoid incentives for malicious behavior.
+- Consider matching your bug bounty program's maximum payout.
 
 ### 4.4 Aggregate Bounty Cap (USD)
 
-The maximum total bounty payout across all whitehats for a single incident. Bounties will be distributed pro-rata.
+In V3, if the combined bounties for an exploit or series of related exploits exceed an optional aggregate cap,
+the bounties are reduced pro rata.
 
 **Rule:**
 
-- If you set an Aggregate Bounty Cap, you must set retainable to false so all funds return to the protocol first, then
-bounties are distributed.
+- If you set an Aggregate Bounty Cap, set `retainable` to `false`.
 
 ### 4.5 Retainable
 
-Whether whitehats keep their bounty directly or return everything first.
+Whether an eligible whitehat may retain the bounty under Section 3.
 
-- **True**: Whitehat deducts bounty before returning funds.
-- **False**: Whitehat returns all funds; protocol pays bounty afterward.
+- **True**: The whitehat may deduct the eligible bounty from Returnable Assets.
+- **False**: The whitehat returns all Returnable Assets. Payment is subject to Section 3.
 
 **Rule:**
 
@@ -134,7 +134,7 @@ Determines whether whitehats must verify their identity.
 
 - **Anonymous**: No KYC (most crypto-native option).
 - **Pseudonymous**: Requires a pseudonym.
-- **Named**: Legal name verification (KYC required).
+- **Named**: Requires legal name verification.
 
 **Tips:**
 
