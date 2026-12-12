@@ -387,6 +387,64 @@ If you're managing a community on Telegram, educating your members about securit
   - Create a security checklist for new community members
 </Checklist>
 
+### If Your Telegram Account Gets Compromised
+
+Act quickly. A newly logged-in device cannot terminate your other sessions for the first 24 hours, so if you still have
+an active session, you have a short window to remove the attacker before they can remove you.
+
+**Signs of compromise:** unknown entries under Active Sessions, login alerts from the "Telegram" service account you
+didn't trigger, contacts reporting messages you didn't send, a changed Two-Step Verification password or recovery email,
+or being unexpectedly logged out.
+
+#### If You Still Have Access
+
+<Checklist id="if-you-still-have-access">
+- [ ] **Terminate all other sessions:** Settings > Devices (desktop: Privacy and Security > Active Sessions) >
+  **Terminate All Other Sessions**
+- [ ] **Reset Two-Step Verification:** Settings > Privacy and Security > Two-Step Verification
+  - Set a new, unique password the attacker has never seen
+  - Confirm the recovery email is yours, and change it if it isn't. Secure that email account as well (see [[1] Recovery
+    Email](#1-recovery-email) below)
+- [ ] **Review passkeys:** Settings > Privacy and Security > Passkeys > remove any you did not create
+- [ ] **Check linked phone number:** Settings > tap your number > confirm it is still yours
+- [ ] **Revoke website logins:** Settings > Privacy and Security > Logged in with Telegram > disconnect all
+  unknown sites and bots
+- [ ] **Check what was changed:** review recent outgoing messages, chat folders, username, profile photo and bio, and
+  any groups or channels you own (admins, invite links, linked bots)
+- [ ] **Report it:** use the second option on the [Telegram restore page](https://telegram.org/restore), "I do have
+  access, but someone else seems to be using it"
+</Checklist>
+
+#### If You Have Lost Access
+
+<Checklist id="if-you-have-lost-access">
+- [ ] **Try logging in again** with your phone number. If you receive the SMS code and know your Two-Step Verification
+  password, log in and immediately follow the steps above
+- [ ] **Use "Forgot password?"** at the Two-Step Verification prompt if the attacker changed the password and you still
+  control the recovery email
+- [ ] **Submit a recovery request** at [telegram.org/restore](http://telegram.org/restore) > "I can't access my
+  account"
+  - If possible, fill it out from the device and internet connection you normally use for Telegram
+- [ ] **Contact your mobile carrier** if you are no longer receiving SMS codes, as this may indicate a SIM swap. Ask
+  them to restore your number and add a port-out / SIM-change PIN
+</Checklist>
+
+#### After Recovery (or While Waiting)
+
+<Checklist id="after-recovery-or-while-waiting">
+- [ ] **Warn your contacts and communities through a different channel** that your account was compromised, and that any
+  requests for money, links, or files sent during the incident are not from you
+- [ ] **If you are an admin**, have another admin remove your admin rights until you've regained control, then revoke
+  and replace all invite links (see [For Admins](#for-admins))
+- [ ] **Assume anything in your chat history is exposed:** rotate any secrets, API keys, or credentials ever shared over
+  Telegram, and treat any wallet addresses or seed material mentioned in chats as compromised
+- [ ] **Scan the device** you were using for malware, especially if the compromise followed a downloaded file, a Mini
+  App, or a "verification" bot
+- [ ] **Re-run the [Account Security Checklist](#account-security-checklist)** above in full
+- [ ] **For crypto teams**, if funds or protocol infrastructure may be at risk, contact [SEAL
+  911](https://t.me/seal_911_bot) immediately
+</Checklist>
+
 ### Notes
 
 #### [1] Member Control
@@ -410,6 +468,8 @@ Please report scams to reports@\<company\>.com"
 - [Secure Authentication](/iam/secure-authentication): two-step verification and recovery design
 - [Telegram: two-step verification](https://telegram.org/faq#q-what-is-two-step-verification): vendor documentation for
   current UI paths
+- [Telegram: account recovery](https://telegram.org/restore): official form to report a compromised account or request
+  access back
 
 ---
 
