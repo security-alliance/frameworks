@@ -1025,5 +1025,18 @@
       { "name": "New-Joiner", "lastActive": "2026-11-17" },
       { "name": "Active-Last-30d", "lastActive": "2026-11-17" }
     ]
+  },
+  "giladHaimov": {
+    "slug": "giladHaimov",
+    "name": "Gilad Haimov",
+    "avatar": "https://avatars.githubusercontent.com/giladHaimov",
+    "github": "https://github.com/giladHaimov",
+    "twitter": null,
+    "website": null,
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": null,
+    "badges": []
   }
 }

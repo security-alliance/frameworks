@@ -7,7 +7,7 @@ tags:
   - Smart Contracts
 contributors:
   - role: wrote
-    users: [quillaudits, dickson, ElliotFriedman]
+    users: [quillaudits, dickson, ElliotFriedman, giladHaimov]
   - role: reviewed
     users: []
   - role: fact-checked
@@ -132,6 +132,68 @@ contact trees for rapid multisig coordination during incidents.
 Rollback to a previous implementation is not always safe or possible, especially after storage migrations, one-way
 state changes, or downstream integrations have already reacted. In many cases, the safer path is to pause, contain
 impact, and deploy a forward fix or a controlled migration.
+
+
+### Upgrade approval record
+
+The formal change management item above runs every upgrade through a release
+issue and asks for the approval rationale to be documented. That documentation
+should be a completed approval record, not only links to the review
+discussion: a second reviewer must be able to reproduce the approval decision
+from the recorded evidence alone, see which build the evidence covers, and
+find who owns any check that is still open. Copy the record below into the
+release issue and complete it before approval. Keep private keys, wallet
+recovery keys, and production credentials out of the record, and use links
+that the approving team can open.
+
+```markdown
+# Upgrade approval record
+
+## Identify the release
+
+| Field | Your release |
+| --- | --- |
+| Contract, network and proxy type | |
+| Currently deployed release and build reference | |
+| Proposed commit and build reference | |
+| Proposal payload (calldata) hash, and where the reproduction script lives | |
+| Compiler version and build settings | |
+| Deployment owner and independent reviewer | |
+
+## Review the evidence
+
+For each row, enter one of **verified**, **change required**, **missing
+evidence** or **outside this review**. If anything remains open, record an
+owner and the evidence needed to close it.
+
+| Review question | Evidence to attach | Result, owner and open items |
+| --- | --- | --- |
+| Does the proposed implementation preserve the expected storage layout? | Compiler layouts from both exact revisions and the comparison result. Identify any custom proxy storage or namespaced layout that needs separate review. | |
+| Will the proxy retain its approved initialization state? | Test result for the planned upgrade configuration, including expected and observed state and how repeated initialization is handled. | |
+| Is initialization of the standalone implementation appropriately restricted? | Implementation build reference, deployment configuration and a result tied to that build. | |
+| Do the observed administrative roles match the approved assignments? | For each role, the expected and observed account, evidence source and date. Record who reviewed custody and shared recovery separately. | |
+| How will the team confirm the change took effect? | Named person, expected deployed artifact, state to observe and where to record the confirmation. | |
+
+## Make the decision
+
+- Changes required before release:
+- Evidence still needed, with owner:
+- Checks outside this review and who accepts them:
+- Reviewer, disposition, date and release reference:
+- Post-deployment verification owner and evidence:
+```
+
+The payload hash field binds the approval to the exact bytes that will be
+executed. Stage 4 covers how to build the proposal calldata reproducibly and
+verify it against the onchain proposal; the hash recorded here is the value
+that signers and voters check against.
+
+**Example.** A record holds a compatible layout comparison and a passing
+proxy initialization test, but no test for the standalone implementation.
+Record the two verified results, name the missing implementation check as an
+open item, and assign it to the deployment owner. The reviewer can close the
+item when the submitted result identifies the agreed artifact and
+configuration.
 
 ## Stage 2: Build and Test
 
@@ -655,6 +717,7 @@ deployment scripts, is essential for safe upgrades.
 - [Governance](/governance/overview): the decision-making process these proposals move through
 - [Security Council Best Practices](/governance/council-best-practices): emergency powers alongside normal governance
 - [Multisig for Protocols](/multisig-for-protocols/overview): executing approved proposals on-chain
+- [Chain Casebook record](https://neatkitlab.com/upgrade-review.md): the free template this record is adapted from
 
 ---
 
