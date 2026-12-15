@@ -1025,5 +1025,18 @@
       { "name": "New-Joiner", "lastActive": "2026-11-17" },
       { "name": "Active-Last-30d", "lastActive": "2026-11-17" }
     ]
+  },
+  "Jeon1691": {
+    "slug": "Jeon1691",
+    "name": "develicit",
+    "avatar": "https://avatars.githubusercontent.com/Jeon1691",
+    "github": "https://github.com/Jeon1691",
+    "twitter": null,
+    "website": "https://develicit.com",
+    "company": null,
+    "job_title": null,
+    "role": "contributor",
+    "description": null,
+    "badges": []
   }
 }
