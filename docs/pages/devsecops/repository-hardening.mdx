@@ -65,6 +65,13 @@ branches.
 - For high-sensitivity branches, require **2+ approving reviews** and
   restrict who can push to specific teams.
 
+For an independent review of the latest changes, enable
+[**Require approval of the most recent reviewable push**](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets#require-a-pull-request-before-merging).
+This requires an approval from someone other than the last person to push.
+Keep the stale-approval rule above: it dismisses earlier approvals when the
+diff changes. Requiring independent approval of the latest changes complements
+that rule; it does not replace it.
+
 [Learn more about protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
 
 ### 3. Harden GitHub Actions
