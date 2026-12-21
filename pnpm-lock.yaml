@@ -37,14 +37,14 @@ importers:
   .:
     dependencies:
       '@aws-sdk/client-s3':
-        specifier: 3.1181.0
-        version: 3.1181.0
+        specifier: 3.1185.0
+        version: 3.1185.0
       '@aws-sdk/lib-storage':
-        specifier: 3.1181.0
-        version: 3.1181.0(@aws-sdk/client-s3@3.1181.0)
+        specifier: 3.1185.0
+        version: 3.1185.0(@aws-sdk/client-s3@3.1185.0)
       axios:
-        specifier: 1.21.1
-        version: 1.21.1
+        specifier: 1.22.0
+        version: 1.22.0
       exceljs:
         specifier: ^4.4.0
         version: 4.4.0
@@ -89,8 +89,8 @@ importers:
         specifier: ^19.3.0
         version: 19.3.0(@types/react@19.3.3)
       cspell:
-        specifier: 10.6.0
-        version: 10.6.0
+        specifier: 10.7.0
+        version: 10.7.0
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -109,70 +109,70 @@ packages:
   '@antfu/install-pkg@2.1.0':
     resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
 
-  '@aws-sdk/checksums@3.1002.9':
-    resolution: {integrity: sha512-p6uSD4qGEqcHhe9nt9Q7j3cLD7WogBXgIN5q8y5puREscQbC182X9ls0BpHlQD0ww1K7M7lOa1N2uXqCJXrQ6A==}
+  '@aws-sdk/checksums@3.1003.0':
+    resolution: {integrity: sha512-W8qHobioYECJiH7Z6VvkFhkvpFKvN0Uup4MMYvSdWypZvHyd2bmeRwjpI/UWPHOUbYgU6RzoW39pr5YTkloj5Q==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1181.0':
-    resolution: {integrity: sha512-otQi/BLgF+hG9wZk9A+Q7pjAs1Di8SiqL+Epnbg5vZa17iVLe4SafM/iabRXwQZPVxLQcNNkuW7KzvMPbJtzOQ==}
+  '@aws-sdk/client-s3@3.1185.0':
+    resolution: {integrity: sha512-bKxPVMUeCJjCp6laUWj31+cczGKNwSOOZ9Nmdcw5bkLRVo9nQ6XhLBNpypfgBIbF//Eta9xj9xQVKTNjRhF5Hw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/core@3.981.4':
-    resolution: {integrity: sha512-lnG/BdYHz6/+tlkBsAAt7+TUiw5AtMc5MpUJovh6jIaoDmv1WYtvTM3WD5kUSAVatlYYw/q1Mj2Lp7l7noEZIQ==}
+  '@aws-sdk/core@3.982.2':
+    resolution: {integrity: sha512-HfR8wRRXRAXC1/baKX3oLhTd9oky9ZRaDLSRFx8wufNH0eiOgLBbiaaJ6cInbNePQ5Udl4dlP8KqX7f4wScFQg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-env@3.972.88':
-    resolution: {integrity: sha512-KlW36Bk6Tr/coAk9gPcuIo53k+QpHpNLKww/yVhZ9u0h3c4z9hjKpkjAJWFoyHM4VEhhAjFFXCsuMWwUCLRsWw==}
+  '@aws-sdk/credential-provider-env@3.972.91':
+    resolution: {integrity: sha512-GgRdYPoGrkkcNMs7PNdLuHpDsavV2MCk8EsVItNBIfjokkHVt1fQxNlXky+DvqRCJRUFwn4czcIqyLlbyKHBVA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-http@3.972.91':
-    resolution: {integrity: sha512-aX4yPNSZxcf1l96hf/1Js498Ed9v6oHf7S5iJz4yciNgEenocOgAxltt8msJgVQcvw+lG0TXTZWEK4lqKNoOQQ==}
+  '@aws-sdk/credential-provider-http@3.973.2':
+    resolution: {integrity: sha512-6JhXZoHPcwtdS8e6F9Khlh+TIR/ZsqYLNUmlzXSNOTSHO5azJrn122OynhsDHHAdKT4tItU8MCmBygqDXzMTpA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-ini@3.973.35':
-    resolution: {integrity: sha512-ihIi50kFDNVH+7JeI43jn7HYGFehs5flWbrotWfF2RdIyPXbcOkj2xak8xGT7gs9ncyQo/my3739ZyBmTS0Jdg==}
+  '@aws-sdk/credential-provider-ini@3.974.2':
+    resolution: {integrity: sha512-3henlKD5rbOFFUR9S1ziuFHWMWm/S5uqm+cgfq6QBl2K0fOwdGRzjmQX/Kc1tExF/KZS+8Fw7jK/aWJfnuZmSw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-login@3.972.96':
-    resolution: {integrity: sha512-eh6FwSXyGOT9mA2M8XMnAmKXzYtFtqtjJ2d9mHm3lJe/6lKUphV2eYUCRDUm1uMPiuNJYGo++1E7zaJBbo3k9Q==}
+  '@aws-sdk/credential-provider-login@3.973.2':
+    resolution: {integrity: sha512-Ly90DZaPvokalBRksHvd14g+ZXzAOUV7q/aUEpKdtkhEWtr8v7N2wXy9RV1lGoiPirDui7H1BPp75sEN/O+VNA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-node@3.972.102':
-    resolution: {integrity: sha512-3DjaZ556SIprdaZKxXgTZVjaBOZluAxdr8/IF4fq18U7bhsdKTYtKJ4hMDNljteX2LFOChcOvbU4BZSqWZYr1A==}
+  '@aws-sdk/credential-provider-node@3.973.2':
+    resolution: {integrity: sha512-iChm8x0NFwCXSfYzCuA1IS33fnW4N3EZCuwItMy1pOCMwVH5OLCIxjO82btS45oQvMgnDObUsSf9s80Yox8XMQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-process@3.972.88':
-    resolution: {integrity: sha512-A9gvYy2EppJSYfS1TPSEgc4pwBSBdXB3XSUTLu0MW4zKj7A2J7MLyNyuM/Bao8Cv3dPdlbp1H7vKaXrMSw3OXg==}
+  '@aws-sdk/credential-provider-process@3.972.91':
+    resolution: {integrity: sha512-vfehOZfYOy2w5u/YMaYUQQ685As9UBHSU34h3eksK7WBxdKvDQaqLpvzFt48GUK7RkJ/5454eDetJZcQ5sMR/Q==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-sso@3.973.32':
-    resolution: {integrity: sha512-8smreX/ttW+Cs7ie7hHCGShq0rKQMgTLxQmdTHYJD3bZ4YrvE7NPZIdGHuL2UyCe9LW6ES87dBS2rlSU252GoA==}
+  '@aws-sdk/credential-provider-sso@3.974.2':
+    resolution: {integrity: sha512-Fb10YytbqRnzhVVdpEMoojbcuoKpg479fxLrh97Tv84PdEyLtvkJZ5nhvI7VruKxra7sMknJIXMSabY/+YGF6g==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/credential-provider-web-identity@3.972.94':
-    resolution: {integrity: sha512-iuwN8CQOZ5NwhcY+/1kiYQc62yo6ROgLnYQIh9/fn221mXionBzDnAT67AK2F3kG4tFLxL7cvhS1OoLKUUP/8A==}
+  '@aws-sdk/credential-provider-web-identity@3.973.2':
+    resolution: {integrity: sha512-bZLZZxkuDh0hmBQPKl+1PQTCMV+FhAo7zKt3VNQ1aJuKb6NN5kZUJMVK/LQgo9KEtBbRj7b4ISky3PGqPcd6bA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/lib-storage@3.1181.0':
-    resolution: {integrity: sha512-yoc5E5H1vra9B//lbQ53y/DN3wRi8vKEi+3Qr6/9UaTK1sWy10TIiqvEfBd1P2oVg5ceAmvk3rpsdr08e/vGTw==}
+  '@aws-sdk/lib-storage@3.1185.0':
+    resolution: {integrity: sha512-5p/NMsNX3Wbe6YHZ2uqx1mK7l+3UPTPJTfERe/93WvohNWVu+9GyfPeEvzl7nX6Zom49d8ddB9wDqRPRmYSuzg==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      '@aws-sdk/client-s3': ^3.1181.0
+      '@aws-sdk/client-s3': ^3.1185.0
 
-  '@aws-sdk/middleware-sdk-s3@3.972.95':
-    resolution: {integrity: sha512-i4UnQrMlqcYDgor/Rl0g795ONG2IbPRjH2b1g0Rr7p5WBQJ9n2tbcCRGNRk9fNqVmjk8t0uA+qW5drOP+WpNJA==}
+  '@aws-sdk/middleware-sdk-s3@3.972.98':
+    resolution: {integrity: sha512-EQoNB4sJF5Wst/fPVLP3yct/p/DjpAi2VuqiNTT++XaXT+B1qRRnmx8xHvqaE7pWNnMe/mOnsVCxBhnBevJlZA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/nested-clients@3.998.7':
-    resolution: {integrity: sha512-1YANVxJzu2OZaHNf5T/BtR0daiaGpoJTmA2d0dUs6U8deiDQytUC/IlZNT8uzby9PZ4QeSY7Bnv7k8WoO8bU+g==}
+  '@aws-sdk/nested-clients@3.998.10':
+    resolution: {integrity: sha512-WMKqcts+bR+F6tWUuQD7k/B1W5swrHzB2sB0zrq+CqweUd6yLYsAPVHXXAeDZ43/yir0pJiWmmSZAb384JZ55g==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/signature-v4-multi-region@3.996.53':
     resolution: {integrity: sha512-Qsy2NibCVCoacZk3thQzWJ9OIsec64cCRhH+6vO/ugqty71Km/w+vnqX4dcJzj6ExaTmE4C1t6qei8Xg6I0W7w==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/token-providers@3.1188.0':
-    resolution: {integrity: sha512-7E9voWpeCvUhMQpXWaaiLcBBosZQ70RTfktefD0gWE1RvP7qtAMTz7oN23BMI73T7uy8n7CI61X97PNgGdlRtQ==}
+  '@aws-sdk/token-providers@3.1194.0':
+    resolution: {integrity: sha512-Ic9ioN5UamzY7EfT8tK5RnVfKYFDcYcE0ttMZ6Y9CqYOKZGA+993d+8J34tVEEfqK2Ag7uFpkfTnlYp8UnsGmQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/types@3.975.2':
@@ -344,234 +344,234 @@ packages:
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
 
-  '@cspell/cspell-bundled-dicts@10.6.0':
-    resolution: {integrity: sha512-UTXEbjBjrT42xaLOzDEsy5yC2lPg/76vKXr1c2jKAlFPZm4ypHb/vLtAe7o7FRA12Uf9E/CruCFi24+Nl5BF0A==}
+  '@cspell/cspell-bundled-dicts@10.7.0':
+    resolution: {integrity: sha512-pPFGNo2Ok03ZZcesNU+hC3aoz8h4bYq0gSMpbMRkrhfxsc+bV3fs1ZEferZ0pJyE3xWroSfn1AyUDT6NBpR08g==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-json-reporter@10.6.0':
-    resolution: {integrity: sha512-C+AeJVvKw9eHjgSCIpNeZqFwhfWjAFsh/Pii7aUE0D5D5Z3Wsp3PVVpE+FuVqXifolovvUD9/WAdnF9pXpTVhw==}
+  '@cspell/cspell-json-reporter@10.7.0':
+    resolution: {integrity: sha512-37NaaMRDKgRK8C9AQkeULW7grKeOJaaminPfp76JNRygqqHtGXu6AWC2BismIkesBS3MudjSIT+/DTl8M3Bg5w==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-performance-monitor@10.6.0':
-    resolution: {integrity: sha512-szw9iMx/C1/T7bLFjFL9NsEat/B6aeVe6xHte61S5sgAU2KWLr4TjaFLYsM3S0zLZCekbWGEoNPcpVU+hiPtRA==}
+  '@cspell/cspell-performance-monitor@10.7.0':
+    resolution: {integrity: sha512-RsBX2qzvLGK9LVQsQ/JVRkKmEMO74QyAgKblfjZJk1fxqRdQZfxvdlJOlhRF9Wfpp0zAsA0VMQAVUd38UBxJyw==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-pipe@10.6.0':
-    resolution: {integrity: sha512-CmmL+y383uFUf1B+uy5Tn5x7tJz0+jHeMaR4FfggYNhtxRnxF8QQ66OCtfQvzQTszOVPhaxutMwJqJ3QBg8R8w==}
+  '@cspell/cspell-pipe@10.7.0':
+    resolution: {integrity: sha512-FaG2kfiBMgDWaxHAcFDJ5X9l/vlDSEMnvTHRc2MTO6I1P5YD+BijcXpeVEb1824IeyoqWHkmnec9Kv46F6xvkQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-resolver@10.6.0':
-    resolution: {integrity: sha512-bxepi38Ru0crpEGD7vikKgaffe6fAweV6JhQ2wmwYjWCPQr+otgbs4O/1uCkGiR/M1Zf9xjNT2u0KanQKnYlJw==}
+  '@cspell/cspell-resolver@10.7.0':
+    resolution: {integrity: sha512-vbTcWScsoFOwTZS9hFc3ri2AtV5/zwlQ3PEOqYfkMnhNL10Yr1KSIlKjlAp4ADPKQNxkWqnyiyvFS8Gam+AFBQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-service-bus@10.6.0':
-    resolution: {integrity: sha512-zGC8JoHP4Y5j62BfnAAjxdOt+noC1qLa+bV07mCG36C+fLTCqW3fAXtwlcB0cnPW09FUGmESemIEYtMzOZqkjw==}
+  '@cspell/cspell-service-bus@10.7.0':
+    resolution: {integrity: sha512-kmRYpOTjqDi83ne6v7SQBUhFYgKNYikS06hyWikBTo5uaGLo8VRKbFjy1g97SfNpuXVZYhC1mDQKkpheEeVtNA==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-types@10.6.0':
-    resolution: {integrity: sha512-QVEVG+PIN9I+vT7XlNGxYGMXcqUahxE6w3gFMI0OPxzh5uOa9OGHKO9B60P55H86YZwg4BeloaU+JSnNd/npew==}
+  '@cspell/cspell-types@10.7.0':
+    resolution: {integrity: sha512-XT6NhG8wr3vT9XB2j3qZ6Ki5jUY+zGyVY/3iFUREzjVdxpkyA755N3G8sYa5EOtfzq3SCEIotA2buGgNYzaKhQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/cspell-worker@10.6.0':
-    resolution: {integrity: sha512-fDonUd4Vmoqdadht4qwivJu5lAjanJH8oATjiCJVDvjxD7wUAhP5/y+PmBH+IqHOUyRrjFZWx2IabIAMlh2OoA==}
+  '@cspell/cspell-worker@10.7.0':
+    resolution: {integrity: sha512-cEuwn8r4NbEtkmC9uJlvXWn0sXw2dereWYdybD8z3sHt9npVvR/07tnwgZWBY/tnL1TN892tPqObd2FLdBe7OQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/dict-ada@4.1.1':
-    resolution: {integrity: sha512-E+0YW9RhZod/9Qy2gxfNZiHJjCYFlCdI69br1eviQQWB8yOTJX0JHXLs79kOYhSW0kINPVUdvddEBe6Lu6CjGQ==}
+  '@cspell/dict-ada@4.1.2':
+    resolution: {integrity: sha512-2RT23Ivf1DEgp2EITymZZj4b2rrfbmVKzSqgqrryN8dwz/+JCvIku1v/DFQzMbpYUwufLUEBdu+h6cq005Q6yA==}
 
-  '@cspell/dict-al@1.1.1':
-    resolution: {integrity: sha512-sD8GCaZetgQL4+MaJLXqbzWcRjfKVp8x+px3HuCaaiATAAtvjwUQ5/Iubiqwfd1boIh2Y1/3EgM3TLQ7Q8e0wQ==}
+  '@cspell/dict-al@1.1.2':
+    resolution: {integrity: sha512-kBp4D7LZH33BTZy9qAuHAIKj6I3MknQ00iDOviEsWkYHrtdpRdNgDPgdyuIwHG9lU9h84uG8PmFCw8YPS8hgXw==}
 
-  '@cspell/dict-aws@4.0.17':
-    resolution: {integrity: sha512-ORcblTWcdlGjIbWrgKF+8CNEBQiLVKdUOFoTn0KPNkAYnFcdPP0muT4892h7H4Xafh3j72wqB4/loQ6Nti9E/w==}
+  '@cspell/dict-aws@4.0.18':
+    resolution: {integrity: sha512-WacHPCGPjfwwZ1qmb1rQ5NfBnFNd3mAfHkXk2PVG1BJkDxxYJxgRdF7TMBoHtB99knlWEaGX572LyUOusOE2gQ==}
 
-  '@cspell/dict-bash@4.2.3':
-    resolution: {integrity: sha512-ljUZoKHbDqw5Sx0qpL2qTUlmkmr+vhZH/sCNrNaBZKTbdgiswErSnIF1jRbGmEitJNxHRHWsuZyVgnTGfVO1Yw==}
+  '@cspell/dict-bash@4.2.4':
+    resolution: {integrity: sha512-UTN4C8/e8lafRCjtD7xd6z1CJMqemW3YOByGgGuPUg3OPV3SPzPgNNu3YWHxOnnGovGK5+B5oYeUWn1pGpvq6w==}
 
-  '@cspell/dict-companies@3.2.14':
-    resolution: {integrity: sha512-3EeCXEjd6ocbKNEHsPHViHJrDduJsVo9ixr0EMrzUO6OVCXlLSCLosDUzeANQidu/u6WA1ln63uRJ9fAGAKHzw==}
+  '@cspell/dict-companies@3.2.15':
+    resolution: {integrity: sha512-v6haYDyoK3qDJZ948MdmGeteM3/cXh0F91kW8N++ALoDHa36I8AuS37XNpLFxrgUwR+7zRJIl3EP9CqjIBxwmA==}
 
-  '@cspell/dict-cpp@7.2.1':
-    resolution: {integrity: sha512-3H/WCyYuI59AaCbHcgL3gSQV4oI4yaNZM4EjXJeeoAMKw1tg0+TdXWG+Vpk8vdOJYlbQv59vXA8n2r0oEfdfmA==}
+  '@cspell/dict-cpp@7.2.3':
+    resolution: {integrity: sha512-sz8DATx2jRZBJ+ywZRPuHrYZpTbDs+lnsIsgUKHJHMhtUOvVmX7uRvt3QLyHcfMSyucE5PETO3QKz9ZZPlRIVQ==}
 
-  '@cspell/dict-cryptocurrencies@5.0.5':
-    resolution: {integrity: sha512-R68hYYF/rtlE6T/dsObStzN5QZw+0aQBinAXuWCVqwdS7YZo0X33vGMfChkHaiCo3Z2+bkegqHlqxZF4TD3rUA==}
+  '@cspell/dict-cryptocurrencies@5.0.6':
+    resolution: {integrity: sha512-Kb8l7hl/RwXwl5Cm+Jlt7VgKDAoj7t7HHP/WKBU5yFIpIg60+kyDEw3ENfTQLxHzbzqLMElL2cdDvYh1Q2eiKA==}
 
-  '@cspell/dict-csharp@4.0.8':
-    resolution: {integrity: sha512-qmk45pKFHSxckl5mSlbHxmDitSsGMlk/XzFgt7emeTJWLNSTUK//MbYAkBNRtfzB4uD7pAFiKgpKgtJrTMRnrQ==}
+  '@cspell/dict-csharp@4.0.9':
+    resolution: {integrity: sha512-YUB0O1zJQwtkwKDOleQ95uaZoIRbToN3mv1n1fOa/kwJ1Zyr1NvFcyeadgh5TGvOBKxinGZWt1Xk9nrSZb2B4w==}
 
-  '@cspell/dict-css@4.1.2':
-    resolution: {integrity: sha512-+ylGoKdwZ2sVOCOnU2Eq5wDZx+RaVX3HoKyNHGGsFvhSw6IidQ6tH/mAPKBDofViHJoWCPNlklE0lTr6MDG3QA==}
+  '@cspell/dict-css@4.1.4':
+    resolution: {integrity: sha512-loiu2Pi0EVjmKTqutfB6J7QYEjYYYLPiLJ/krjELE+rx8iMdT3qzRoX2TwU2r1qGBcYLhJ2v59Yq8X87kaNzmQ==}
 
-  '@cspell/dict-dart@2.3.2':
-    resolution: {integrity: sha512-sUiLW56t9gfZcu8iR/5EUg+KYyRD83Cjl3yjDEA2ApVuJvK1HhX+vn4e4k4YfjpUQMag8XO2AaRhARE09+/rqw==}
+  '@cspell/dict-dart@2.3.3':
+    resolution: {integrity: sha512-JXQP1m2YUF527v7Prx6OsCyhmyCF1J8AXSTrUe/p54V64VtsnmLdJpKadpMiBSt6ugMwOcv352Ga6wfALSE1rw==}
 
-  '@cspell/dict-data-science@2.0.17':
-    resolution: {integrity: sha512-6KuM1tXc1PROGu2VJjRMIkFI3lf/1c3ReFqbjV148m5w8SwNVej4Jp6nJa2f64xyaR5Z+LSRTr5RvDDJVovP8A==}
+  '@cspell/dict-data-science@2.0.18':
+    resolution: {integrity: sha512-0oXBakdUlfscp16KId9d7YYh5Pz+C9fArgjneLjerKaKqDXuQN8byDfi8t36rMyptdFz11mnmHjKr7RuT054LA==}
 
-  '@cspell/dict-django@4.1.7':
-    resolution: {integrity: sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA==}
+  '@cspell/dict-django@4.1.8':
+    resolution: {integrity: sha512-kHUbQMCREkxZDFvEtqm2BD0jbZ2YiUCwFjDOajSp0tGg0PZXh0KPPE37kxjoAaABRL03vFVhtNb0nUCO+eQ9tg==}
 
-  '@cspell/dict-docker@1.1.17':
-    resolution: {integrity: sha512-OcnVTIpHIYYKhztNTyK8ShAnXTfnqs43hVH6p0py0wlcwRIXe5uj4f12n7zPf2CeBI7JAlPjEsV0Rlf4hbz/xQ==}
+  '@cspell/dict-docker@1.1.18':
+    resolution: {integrity: sha512-o1ol+819+nJzC9qNHr9WUZA40W3dTntjUWgl5pofvvc4JpIs1qfUg8aqcDx2CHR0w1Xg6/+nL1VV0lREz4lzKg==}
 
-  '@cspell/dict-dotnet@5.0.15':
-    resolution: {integrity: sha512-j2MUKPlzMeDy/mnb1EjmtkX8e6VzZdw60Qyf6vPlp7WZhUwwp2LBlKOWx7+hASjP6k4a0nDpmn77G+4upxvbZA==}
+  '@cspell/dict-dotnet@5.0.17':
+    resolution: {integrity: sha512-/uKoy+ufycBsHqdUZJTlguos8RGbl51X4Hwvst2igqQyIal7aJ6RikPxRhGPxGUCMELWXJYmszb6vufuK27c5w==}
 
-  '@cspell/dict-elixir@4.0.8':
-    resolution: {integrity: sha512-CyfphrbMyl4Ms55Vzuj+mNmd693HjBFr9hvU+B2YbFEZprE5AG+EXLYTMRWrXbpds4AuZcvN3deM2XVB80BN/Q==}
+  '@cspell/dict-elixir@4.0.9':
+    resolution: {integrity: sha512-ccORmMaZUpN2tGAWgURJqerIsvA+aOzTX6dmRSsEzBrcGDQ5U4v8gYaman1gP1b87OzG9skPKbVFHyYJMoAUvw==}
 
-  '@cspell/dict-en-common-misspellings@2.2.7':
-    resolution: {integrity: sha512-hZhLJ8QEXNkKXz0GyUXCD0DCp0V7+DtnGNfide0SUWdSNZK8bAWugBc/d2SJYx6jEXnJu6TxGT9KUAdEeYrbQQ==}
+  '@cspell/dict-en-common-misspellings@2.2.10':
+    resolution: {integrity: sha512-fhxKy5tFOOms6TVvwU6CnpIX1nHufIblZApecJzqGzUn/RykABvUeeOnMnQ152drgPGhJoVJuwfvGwAg7VAfQg==}
 
-  '@cspell/dict-en-gb-mit@3.1.32':
-    resolution: {integrity: sha512-bEASyTAzXLowmFWrZIJjeAeCpY9g3jcYDO3tVyFDL/UaAuz0UvCVgOEyg+Ym7bclijqvXmj0xXOD/cW2XWG8iw==}
+  '@cspell/dict-en-gb-mit@3.1.35':
+    resolution: {integrity: sha512-gqlbXOPqdTMbJD6ldII9pvvf+ZLAq2as2+G1seudyc2UaltvZUyNw/mWtxgAGTKpielj1Q+kVfpbxnPTEHygYg==}
 
-  '@cspell/dict-en_us@4.4.43':
-    resolution: {integrity: sha512-RK0zfFXSPi0G/zmV9YgUhS2xw9eTV/8DtQ+ouLIiRZ8ejWRt2zhAonu5di+qmIhzhQ62fg7d3tMz3WwRy82yJA==}
+  '@cspell/dict-en_us@4.4.46':
+    resolution: {integrity: sha512-oXrOpqA/ZOOFmYvziz1X7Rv2qLrHxkGly5gEd9IRcUX53hdfZiHyzoLtCTgQJLWR5X0rQma1r752XBiwLszXEA==}
 
-  '@cspell/dict-filetypes@3.0.18':
-    resolution: {integrity: sha512-yU7RKD/x1IWmDLzWeiItMwgV+6bUcU/af23uS0+uGiFUbsY1qWV/D4rxlAAO6Z7no3J2z8aZOkYIOvUrJq0Rcw==}
+  '@cspell/dict-filetypes@3.0.19':
+    resolution: {integrity: sha512-ITW7RMCx0iiT0qoE3NsLSRh20E670ISP6CJ8u3lmOqyQvMpKlxygmikXfPKKMd7vub93Qp0iyR87BTZP1OGqAg==}
 
-  '@cspell/dict-flutter@1.1.1':
-    resolution: {integrity: sha512-UlOzRcH2tNbFhZmHJN48Za/2/MEdRHl2BMkCWZBYs+30b91mWvBfzaN4IJQU7dUZtowKayVIF9FzvLZtZokc5A==}
+  '@cspell/dict-flutter@1.1.2':
+    resolution: {integrity: sha512-jdCaH6FTOdk6Rxv1q5EobJJn3ocZTkHzjui1BMlfzNwnh6RPUBGxUREL2xE6h8bW9dL7IVGj0wqcnd4r6Mi+dA==}
 
-  '@cspell/dict-fonts@4.0.6':
-    resolution: {integrity: sha512-aR/0csY01dNb0A1tw/UmN9rKgHruUxsYsvXu6YlSBJFu60s26SKr/k1o4LavpHTQ+lznlYMqAvuxGkE4Flliqw==}
+  '@cspell/dict-fonts@4.0.7':
+    resolution: {integrity: sha512-guvR/J9R86YDksO09tiNOOQNAXFeMug8G/0jM4snsdADyG/Qb3cHE1zP6ETvw4ktUqCsN3LruDDbuhwvABOWEg==}
 
-  '@cspell/dict-fsharp@1.1.1':
-    resolution: {integrity: sha512-imhs0u87wEA4/cYjgzS0tAyaJpwG7vwtC8UyMFbwpmtw+/bgss+osNfyqhYRyS/ehVCWL17Ewx2UPkexjKyaBA==}
+  '@cspell/dict-fsharp@1.1.2':
+    resolution: {integrity: sha512-dTlfaTjsPtOEcKbuN3vJptJGVaCsr6Izh8zh8I62uF59ozwPy/uLapSq8GbOWKkJnLDSoNJj2kZAvtvD0KCjYA==}
 
-  '@cspell/dict-fullstack@3.2.9':
-    resolution: {integrity: sha512-diZX+usW5aZ4/b2T0QM/H/Wl9aNMbdODa1Jq0ReBr/jazmNeWjd+PyqeVgzd1joEaHY+SAnjrf/i9CwKd2ZtWQ==}
+  '@cspell/dict-fullstack@3.2.11':
+    resolution: {integrity: sha512-vL8v7BOFUQdGrQ4OBgvYBZ7qGmOG1KG48SH0828bUodBx2CQ3x8Y5DOObhBZ3256+q/dx70HoUd1FQNBO5tRUA==}
 
-  '@cspell/dict-gaming-terms@1.1.3':
-    resolution: {integrity: sha512-hLGzd/f+KX5B/5YxAXuQi4DYEfu6IKudtNFO/Nima3JLXD+8Xn+d0q6VdaBxkWVhGYlzow9o+dce+S9mNtgpMg==}
+  '@cspell/dict-gaming-terms@1.1.5':
+    resolution: {integrity: sha512-SrS8qr3yiZ9g0XjbssorRnMcQlb0AYhi95NbRZUoPxcx7JjTpaFvUVWpGAFwr838wvO4/xC1vLIPHl51ExIcrA==}
 
-  '@cspell/dict-git@3.1.1':
-    resolution: {integrity: sha512-XvuGVYj9YEu4EzntqyhH8XlTRyy57C6j8oxkIbUQfR2UYzxZGAP77XHl7qY7eC/40r/haDwnBaccyFR6BRmUCg==}
+  '@cspell/dict-git@3.1.4':
+    resolution: {integrity: sha512-8OXOm+9MufCUrn06fkOiU7d8UakmJKD47NfZtsT05PpEZDdKfF409efOtzUJVVnAJhACOWdC1yPcTyFkoebOVA==}
 
-  '@cspell/dict-golang@6.0.30':
-    resolution: {integrity: sha512-GSRjlql6o/exczHcPF7y7Xo5J4uH9q4Ct5MGnzEqAufQrctk48CC9S/4N94f/Hq+fr25RhiFfqMrsv+sxLZ7pA==}
+  '@cspell/dict-golang@6.0.31':
+    resolution: {integrity: sha512-5HKTXrJX8hq+UIosubeYL3kXhyZ0wJvYLNLcBYO+UAePg9fbtIIe9GSux55vJfA2MtN1kYK3j2dNdo2GXwR79Q==}
 
-  '@cspell/dict-google@1.0.9':
-    resolution: {integrity: sha512-biL65POqialY0i4g6crj7pR6JnBkbsPovB2WDYkj3H4TuC/QXv7Pu5pdPxeUJA6TSCHI7T5twsO4VSVyRxD9CA==}
+  '@cspell/dict-google@1.0.10':
+    resolution: {integrity: sha512-5viwsFPqMxPzhISqS/HoNMTbMs9/sUFG8eP2ye+zcP30unO8KFnTADjbXgoZVx0bigpQRbbbTBrkJQoJdoklBg==}
 
-  '@cspell/dict-haskell@4.0.6':
-    resolution: {integrity: sha512-ib8SA5qgftExpYNjWhpYIgvDsZ/0wvKKxSP+kuSkkak520iPvTJumEpIE+qPcmJQo4NzdKMN8nEfaeci4OcFAQ==}
+  '@cspell/dict-haskell@4.0.7':
+    resolution: {integrity: sha512-UvuqGovKeN8nYENfElSTYLuJO4/8uIYojd1mMCWVNEXfsANb+tzVPt7FJ0B3TvNc3/FDCLCGqoO1obhVndAv3w==}
 
-  '@cspell/dict-html-symbol-entities@4.0.5':
-    resolution: {integrity: sha512-429alTD4cE0FIwpMucvSN35Ld87HCyuM8mF731KU5Rm4Je2SG6hmVx7nkBsLyrmH3sQukTcr1GaiZsiEg8svPA==}
+  '@cspell/dict-html-symbol-entities@4.0.6':
+    resolution: {integrity: sha512-o/H5VJgxV6Aa3TzPjj/F0NkBTD/2MfFeuqjIiDJe5m+5MaQMCynENvWFKV+cWKmwsr2Z/F/6j0p3pXFY2ez9Ig==}
 
-  '@cspell/dict-html@4.0.16':
-    resolution: {integrity: sha512-9B6/Cpb5YVcYgsEAlKudun1yd4ONllYS/ZibKLYea2apPR+l2vQdARnPrP9kTqa7NUNfRKl7m9Fb6k9rjimnow==}
+  '@cspell/dict-html@4.0.17':
+    resolution: {integrity: sha512-qY/4BGy9sDQj2CUwIikAYAS81Xx5YmWeM1jKpSM+5GoyLpL1BPRxlDYvCgdfsR2rohUUNPHoQpRDbEYQD6vOQA==}
 
-  '@cspell/dict-java@5.0.12':
-    resolution: {integrity: sha512-qPSNhTcl7LGJ5Qp6VN71H8zqvRQK04S08T67knMq9hTA8U7G1sTKzLmBaDOFhq17vNX/+rT+rbRYp+B5Nwza1A==}
+  '@cspell/dict-java@5.0.13':
+    resolution: {integrity: sha512-yh7HF88Mt2m1YcJMg6FIFnYAI79TBE/8sGQm1zZ412KWnNPLBiAYRNlvWufv4ZRh3cfQFjHtOvC+RNgzYOnhDA==}
 
-  '@cspell/dict-julia@1.1.1':
-    resolution: {integrity: sha512-WylJR9TQ2cgwd5BWEOfdO3zvDB+L7kYFm0I9u0s9jKHWQ6yKmfKeMjU9oXxTBxIufhCXm92SKwwVNAC7gjv+yA==}
+  '@cspell/dict-julia@1.1.2':
+    resolution: {integrity: sha512-JI+cRdLfLr2zAJdaq4czNIV2yIudQKrdNKIW6AmJRzDcb5uYtuaQzWY7QIKrezgWxZnseJDI5fYOkYQfCbMnCA==}
 
-  '@cspell/dict-k8s@1.0.13':
-    resolution: {integrity: sha512-ELGkS13k7K/NEfVimBSrxVTfqXvOF/Kvxj4I62YxRm8bvHbfoXgrGaOx28lPiNRz+dmu+yYtvuXbnURKtYbC6g==}
+  '@cspell/dict-k8s@1.0.14':
+    resolution: {integrity: sha512-aWRGwVaiZ7N5dPPQj8zb3HaPw4pZAQvmet+Ey0bmz+p8q0xxRZ7uYZ+i+3RS+bbg3JK3fP6Ba0KTiRnDmxlcdA==}
 
-  '@cspell/dict-kotlin@1.1.1':
-    resolution: {integrity: sha512-J3NzzfgmxRvEeOe3qUXnSJQCd38i/dpF9/t3quuWh6gXM+krsAXP75dY1CzDmS8mrJAlBdVBeAW5eAZTD8g86Q==}
+  '@cspell/dict-kotlin@1.1.2':
+    resolution: {integrity: sha512-q+EBSiR6QDRKm+s5yzLiTV2Dc94cr/bI4naI1rj+iEeCn4HMc7K0+oDOLSbYGb+xOtzbrADtahL5eLzSRV6V9A==}
 
-  '@cspell/dict-latex@5.1.0':
-    resolution: {integrity: sha512-qxT4guhysyBt0gzoliXYEBYinkAdEtR2M7goRaUH0a7ltCsoqqAeEV8aXYRIdZGcV77gYSobvu3jJL038tlPAw==}
+  '@cspell/dict-latex@5.1.1':
+    resolution: {integrity: sha512-DZ3dz4vKRAp+QnbFHpa2R0gd8B4BKC+VV+xhOoXy5+YKUMCFUujmg7JV2U/255k7ZPrJZKsgMZT2X5gI61YBVg==}
 
-  '@cspell/dict-lorem-ipsum@4.0.5':
-    resolution: {integrity: sha512-9a4TJYRcPWPBKkQAJ/whCu4uCAEgv/O2xAaZEI0n4y1/l18Yyx8pBKoIX5QuVXjjmKEkK7hi5SxyIsH7pFEK9Q==}
+  '@cspell/dict-lorem-ipsum@4.0.6':
+    resolution: {integrity: sha512-lUjEoGP4cZTL/ZYcXV5lbN66d1xOWYaP13OlTHowQZCbGoehIsaKvGvEvXtaMTpvHFHV3dindVscF0NZWNARUg==}
 
-  '@cspell/dict-lua@4.0.8':
-    resolution: {integrity: sha512-N4PkgNDMu9JVsRu7JBS/3E/dvfItRgk9w5ga2dKq+JupP2Y3lojNaAVFhXISh4Y0a6qXDn2clA6nvnavQ/jjLA==}
+  '@cspell/dict-lua@4.0.9':
+    resolution: {integrity: sha512-DfZiK3cApR9hh2agBOfqGXrm7TVtnbCB2NXgSs/K9kLUKNMPFaI7hRYwlk6sD4KTIZcXqtCPpiJgFk6SyLRDEQ==}
 
-  '@cspell/dict-makefile@1.0.5':
-    resolution: {integrity: sha512-4vrVt7bGiK8Rx98tfRbYo42Xo2IstJkAF4tLLDMNQLkQ86msDlYSKG1ZCk8Abg+EdNcFAjNhXIiNO+w4KflGAQ==}
+  '@cspell/dict-makefile@1.0.6':
+    resolution: {integrity: sha512-ckCKxHAPNVRUO93POgtrh4V3g5+AdTVFBy9c9aUKpBFh6GiTtcj9Ppmuphlkry8Tb+OcbqoW+6bsU9E9cqpFpw==}
 
-  '@cspell/dict-markdown@2.0.18':
-    resolution: {integrity: sha512-KLRSwVrwKDz4n7bl2XQjzvaBZbGgx5QKkP5Ok1b24xaO3TpXsLhAbAn1mItvFlI2tF6Rkt83iYjQcYppywuf5Q==}
+  '@cspell/dict-markdown@2.0.21':
+    resolution: {integrity: sha512-D7CrU9EGHH5MKN+iWgYSswZRvT8ARwwG+OuplA4ExJzxPSIH14+o7HsFn+DWWgbGSEtF8wsgDv7MJZZtCtkI6Q==}
     peerDependencies:
-      '@cspell/dict-css': ^4.1.2
-      '@cspell/dict-html': ^4.0.16
-      '@cspell/dict-html-symbol-entities': ^4.0.5
-      '@cspell/dict-typescript': ^3.2.3
+      '@cspell/dict-css': ^4.1.4
+      '@cspell/dict-html': ^4.0.17
+      '@cspell/dict-html-symbol-entities': ^4.0.6
+      '@cspell/dict-typescript': ^3.2.4
 
-  '@cspell/dict-monkeyc@1.1.2':
-    resolution: {integrity: sha512-4VzwdSUVqyUVmAKAzMkVwVa7AkvSi1l1OHdQr58MWq4VR4NQDO8sVQSibd2PMxruXTkxJt9UwVQVHgaaVTiV1Q==}
+  '@cspell/dict-monkeyc@1.1.3':
+    resolution: {integrity: sha512-yHsAEtgJaei+v9Blpu3yIHccM8qcIYh4glNfiX/bEiipOZv02ibstY0qyWg3Yww7J+7EjWbpmmVJNBPsxkSY3A==}
 
-  '@cspell/dict-node@5.0.9':
-    resolution: {integrity: sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ==}
+  '@cspell/dict-node@5.0.10':
+    resolution: {integrity: sha512-8PJqftH3RDgdt5oyBPJehX4GuS+gP/t1Jyul3tIX+Qohdww+e26Q6nr8Pq/FDWUujujh+as2jWe71X6QLDp2cw==}
 
-  '@cspell/dict-npm@5.2.59':
-    resolution: {integrity: sha512-TLh621VXkMAz8Ol24Eo/D+TaPD1R03kQhoAOBhbqaqFDmKRTf0akkSw9Jok07tc1ANUsiIXCdXJoREDwwfbbSQ==}
+  '@cspell/dict-npm@5.2.62':
+    resolution: {integrity: sha512-1G6duP9BrsB9nlIyfLc5ziCa1jf0+Ijzu+pfIyAzxR0ukyDgDkMhKVOpd8C9TVm6HiChokakgVzN7Qd49z0L0A==}
 
-  '@cspell/dict-php@4.1.3':
-    resolution: {integrity: sha512-41oKzl7rLVrrVZA/Gs0ESnP6KliEX7c+IwaaNmOL3PAoHasFDVEmIFeENIzuDdM12UcHT+MlLkAm3Qw/lS/ERA==}
+  '@cspell/dict-php@4.1.4':
+    resolution: {integrity: sha512-Ru4GJ8cGcqK9D1KPm931zrFdaBqIag1liAs0DgR0DlYWW7Ehb4k0In/mPDEsGYHcBodVfxFjs64GCZKJfSjKtg==}
 
-  '@cspell/dict-powershell@5.0.17':
-    resolution: {integrity: sha512-khOoIdBgKRk2scnr7888pf70yJ1Tr3RGdnYcAN0MJ2vtaNRKoOTCFc13gXUkNDHwEyhMI1h9oz3KsT180F2amw==}
+  '@cspell/dict-powershell@5.0.18':
+    resolution: {integrity: sha512-xkJ64M8Z5kK324greHJOMJZE69xn5aGJTR3Z8zITIWY0elmE2spDcLT2qQPWWTIy9TBZoh6q5fvpcWG5dgBpXQ==}
 
-  '@cspell/dict-public-licenses@2.0.17':
-    resolution: {integrity: sha512-Asdumgg3oZ4ki//b2a+beiVIsNZA5thim4t4v3lTDLY/6a8VAPmTjzC3Y2t0x7ywC/bzAhi1KW/fg8JlwHDgig==}
+  '@cspell/dict-public-licenses@2.0.18':
+    resolution: {integrity: sha512-0ifDexoVbhaQ5pwgU1eXvm+m4RO6dLFWumBUHsEp01+45YNiEYEPkDu7XWuzmAApqz5OhWirNbR0qd6N+KOE6Q==}
 
-  '@cspell/dict-python@4.5.4':
-    resolution: {integrity: sha512-OmmvMWHABbftDMgtNMX9Ub4K1/5GpWVVumoJ5hlwZe0HkfUXRT/kV8qxthLdNG9G3Z6rfJ/74Ud2et3GIaqD7A==}
+  '@cspell/dict-python@4.5.5':
+    resolution: {integrity: sha512-khgOJ+5WBT+MQnvvSJBfNKJZM2v95BCuMq99skEc6BwChv81I0kD/sZ5HMM7Mmn1UIEvfyypZb2J6HayOeeN7g==}
 
-  '@cspell/dict-r@2.1.1':
-    resolution: {integrity: sha512-71Ka+yKfG4ZHEMEmDxc6+blFkeTTvgKbKAbwiwQAuKl3zpqs1Y0vUtwW2N4b3LgmSPhV3ODVY0y4m5ofqDuKMw==}
+  '@cspell/dict-r@2.1.2':
+    resolution: {integrity: sha512-uKr4aTHP2XOcXtQ7ineN3Y0zKXoAAhJckjnIkCD1xGVjZNrSphEWhsUen3H+oFuJvYqPHxxu94sDUXfKNX20iQ==}
 
-  '@cspell/dict-ruby@5.1.4':
-    resolution: {integrity: sha512-Slw1dLY/pW5liJ5Fle+MIPphIdleZkIM6STDoXCN7sy298GfbfT34sJTcSZcXzZJVXiCEAvlLp+s1YNr6DuWNg==}
+  '@cspell/dict-ruby@5.1.5':
+    resolution: {integrity: sha512-xsLkJ7JkFM3+YXPWRhsYoPyYpWGzfU4jwzRetzsGhCTQiFGJvvjTHgB1/2rEkgw95eqky/A1K2VYG4HWg1ECaQ==}
 
-  '@cspell/dict-rust@4.1.2':
-    resolution: {integrity: sha512-O1FHrumYcO+HZti3dHfBPUdnDFkI+nbYK3pxYmiM1sr+G0ebOd6qchmswS0Wsc6ZdEVNiPYJY/gZQR6jfW3uOg==}
+  '@cspell/dict-rust@4.1.3':
+    resolution: {integrity: sha512-eb/ZBTHhtj2dwMtA0b0wJ1Jy0stKL3O6TVTZbL26Z0HNiDl2rC6KrJElzVG5wqChJo+7stqxJ2iCjo28QJPs1Q==}
 
-  '@cspell/dict-scala@5.0.11':
-    resolution: {integrity: sha512-+D59847Y61KZ0MBoXJzBMtOXfFhezEb6ShjvJlL7bnryyy6iBwAfozbz7OJAe+KrEpYm+GlVV7Wy4FmJSgxBag==}
+  '@cspell/dict-scala@5.0.12':
+    resolution: {integrity: sha512-z68a157oC6M/1TtQXqyRXliKQ1qOEdeLbtJKX+scCXZj9AXvRcT9ixBmxpGGbwk2+O9vlJy3Hu2gNPx04pWMKQ==}
 
-  '@cspell/dict-shell@1.2.0':
-    resolution: {integrity: sha512-PVctvT22lJ49niMiakO8xieY7ELCAzjSqhejWR7bAMb5AZ9F4WDEs+XdGMnoVHWeXq7K5rcepLPmEJb+37zzIw==}
+  '@cspell/dict-shell@1.2.1':
+    resolution: {integrity: sha512-wRHVfbBpGZl3NqmfZiBeP19Hfz3Decf7QMguBxD53+A6hGKChE0C6IJ/0suS43hCs/qaJ3leVdoxpjqhVxjz7Q==}
 
-  '@cspell/dict-software-terms@5.4.11':
-    resolution: {integrity: sha512-gWQypOjzpMqyhnExsLRjhjaD2xkgUNNacOxdUGM+o/jhHv0NWO3axv+dWZKSQOEfffOHbj+O+wVlLyCxHhu9mQ==}
+  '@cspell/dict-software-terms@5.4.16':
+    resolution: {integrity: sha512-SvD4j6rmSG7NNQB4ZL/sooDmTkLl5+mGGFLPBUuhJ+krI7H+Bj5EqKT00iJCyPptbIcbulvBHuGJZpwnlwhpHg==}
 
-  '@cspell/dict-sql@2.2.1':
-    resolution: {integrity: sha512-qDHF8MpAYCf4pWU8NKbnVGzkoxMNrFqBHyG/dgrlic5EQiKANCLELYtGlX5auIMDLmTf1inA0eNtv74tyRJ/vg==}
+  '@cspell/dict-sql@2.2.2':
+    resolution: {integrity: sha512-ghFRARS4PTVTM/a5cvzAVwBhNo31tii+riBD429MxhhFQMiUUUHXIWefQ9F9JsMxBNYqCZ/2fxPsCXQscFe9ag==}
 
-  '@cspell/dict-svelte@1.0.7':
-    resolution: {integrity: sha512-hGZsGqP0WdzKkdpeVLBivRuSNzOTvN036EBmpOwxH+FTY2DuUH7ecW+cSaMwOgmq5JFSdTcbTNFlNC8HN8lhaQ==}
+  '@cspell/dict-svelte@1.0.8':
+    resolution: {integrity: sha512-EA1K04Wn1TpUIGOtWOx9osEKxAZGM7Nw+gz5tctNFXnCrQ+apXBDNi4s8IWDEKz4WNXr9mKOBfkLtj6jkuwdHA==}
 
-  '@cspell/dict-swift@2.0.6':
-    resolution: {integrity: sha512-PnpNbrIbex2aqU1kMgwEKvCzgbkHtj3dlFLPMqW1vSniop7YxaDTtvTUO4zA++ugYAEL+UK8vYrBwDPTjjvSnA==}
+  '@cspell/dict-swift@2.0.7':
+    resolution: {integrity: sha512-MUuz3z9IaPfx5IzOQAJQ3YwmMtu17knEW6uNXQoOvvUaOS4Qpj541SoWFAhv1+sqZZQEqLxQ/5tHSFs53kHGYA==}
 
-  '@cspell/dict-terraform@1.1.4':
-    resolution: {integrity: sha512-Ere42ilvMFvQA4GlcN0OKlruMPR6EsvaB+iTHzj2xc+NJGRK64V7yApUcWrOrSgTiM/vhWXPIsK3OMfiAiNdmA==}
+  '@cspell/dict-terraform@1.1.5':
+    resolution: {integrity: sha512-oUadKZmV0w9B2cMvww7x1+re+naWSPCLMhH6anD/IQydW6fEHOBJI1ajaONYQ+RJtKSiGxP1oZ01GPfo5hMJMw==}
 
-  '@cspell/dict-typescript@3.2.3':
-    resolution: {integrity: sha512-zXh1wYsNljQZfWWdSPYwQhpwiuW0KPW1dSd8idjMRvSD0aSvWWHoWlrMsmZeRl4qM4QCEAjua8+cjflm41cQBg==}
+  '@cspell/dict-typescript@3.2.4':
+    resolution: {integrity: sha512-UlY+cXwYIeOF0BAloqBefqsg0/m87hg+gJ7w0MFJhAHSSpqqsK3l1RcvqCa651F/9zC4JVipzjcljxGgky8oEQ==}
 
-  '@cspell/dict-vue@3.0.5':
-    resolution: {integrity: sha512-Mqutb8jbM+kIcywuPQCCaK5qQHTdaByoEO2J9LKFy3sqAdiBogNkrplqUK0HyyRFgCfbJUgjz3N85iCMcWH0JA==}
+  '@cspell/dict-vue@3.0.6':
+    resolution: {integrity: sha512-P/7fqxqs0NkCDOS7kFC9QcDZJmmBs39VL1Rrx8lkXGTw4E5KfbczykY9YurmyOQx3bN2CGYI+L75R0dWz38CDg==}
 
-  '@cspell/dict-zig@1.0.0':
-    resolution: {integrity: sha512-XibBIxBlVosU06+M6uHWkFeT0/pW5WajDRYdXG2CgHnq85b0TI/Ks0FuBJykmsgi2CAD3Qtx8UHFEtl/DSFnAQ==}
+  '@cspell/dict-zig@1.0.1':
+    resolution: {integrity: sha512-GYQW5CQzT0lY7eHNRziR1yfThZvPyLJVA+u2OKNo96OWRhqDm2PylnziAoACUN/AYGzUrqdiV/M4Jll9H2/OgA==}
 
-  '@cspell/dynamic-import@10.6.0':
-    resolution: {integrity: sha512-Q9xQ/BhLQGuXJEC0SwAZRPYsYClZ14JBv9Jrhoch6yBF9kQVzZrFUHXizSDxnF0ah0FeAqLExLSr09hr24ZDsA==}
+  '@cspell/dynamic-import@10.7.0':
+    resolution: {integrity: sha512-tRY6GLff3/k0lOCScLnkhzsXuv4FZJLL+8/1See9prblO/+60AAzQEipCceNRqZkopafD7O0up8yYBbDaYtwvQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/filetypes@10.6.0':
-    resolution: {integrity: sha512-y/NGuZGJ9k0zBliawKrGmJn42FLRi1U/r2WI4mjU1FeD2Kl5JDK7gxgovr1uQjXpFONazHaTps9f4w0ISQDuZw==}
+  '@cspell/filetypes@10.7.0':
+    resolution: {integrity: sha512-PFmwgsUEd2y7sCKYj0VyexVdVn0nziW9fs95ViOad4Hl9pjWG5YdIbZoR6R2Hdgtta9dKMIyINWRCGLHC1JaJQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/rpc@10.6.0':
-    resolution: {integrity: sha512-oKIAX3gRtoLJDSaUhSSC2lq4PAyW8X76Xd3WTEp+vsbRoK6ETYrapg3pzpkA5JF1QCsZHiD1ga4w1JucvbzACA==}
+  '@cspell/rpc@10.7.0':
+    resolution: {integrity: sha512-rBXKUoHuyBV4dUV8AdWvbAsz9je2/mYMfO5eY5RunyWiVXh20Y6KMtiOThJLqlsaMftXNr+ejY9YaBRcw7yBag==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/url@10.6.0':
-    resolution: {integrity: sha512-s2aqttFVOR6aVU/P05lsq7zHNyXMYjR3Lz1//sxgCwyKYosZ57zkDhwlTfTSrNAWVkhxhrGDCUE5HGQz6IIgHA==}
+  '@cspell/url@10.7.0':
+    resolution: {integrity: sha512-TkeLcaSUnmphauoeGNi1LfsMq+cq4OEfDWiQ2fRfq7PBMYKLks01qiTsl/cgi9M3nAuGc018Lu8b8OXrOEwsAA==}
     engines: {node: '>=22.18.0'}
 
   '@emnapi/core@2.0.0-beta.2':
@@ -1515,8 +1515,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@smithy/core@3.42.1':
-    resolution: {integrity: sha512-j+w0qglaXu1XIrNyhKS/rPr4nMghZ0/xmiVMJnNiWMvAV8JYSLaht8xGMUPMM6FMjfb952H8kuGBvfhwm/t4FQ==}
+  '@smithy/core@3.43.3':
+    resolution: {integrity: sha512-rCI4izVySauHo8TDsINIL/iaNoobsAG3jDJC+7+vDv7z1m5RCDaVR7kD5LbACVAG6f2Q62O6D5YOPYQsIUputw==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/credential-provider-imds@4.6.0':
@@ -1545,8 +1545,8 @@ packages:
   '@stitches/core@1.2.8':
     resolution: {integrity: sha512-Gfkvwk9o9kE9r9XNBmJRfV8zONvXThnm1tcuojL04Uy5uRyqg93DC83lDebl0rocZCfKSjUv+fWYtMQmEDJldg==}
 
-  '@streetsidesoftware/auto-resolve-map@1.0.1':
-    resolution: {integrity: sha512-4MYCw4F+xdLJgBaPYQ8fxbCqwZpjUBPVJbXvLw9b9HNkcuTV3JmoajsYibKgvP92RKqjXUtqwF5tIfK9oRMuEg==}
+  '@streetsidesoftware/auto-resolve-map@1.0.2':
+    resolution: {integrity: sha512-393qEhaCDxe966AkPjSZlvucTIpPH9VecLrZ0ACSW0KdSAAZqmF0ECnUU/em1JBz0/F7oWmc6WtUwz+UH8tEGQ==}
     engines: {node: '>=22.18.0'}
 
   '@streetsidesoftware/unindent@1.0.1':
@@ -2222,8 +2222,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   bail@2.0.2:
     resolution: {integrity: sha512-0xO6mYd7JB2YesxDKplafRpsiOzPt9V02ddPCLbY1xYGPOX24NTyN50qnUxgCPcSoYMhKpAuBTjQoRZCAkUDRw==}
@@ -2236,6 +2236,11 @@ packages:
 
   baseline-browser-mapping@2.11.43:
     resolution: {integrity: sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2267,6 +2272,11 @@ packages:
 
   browserslist@4.29.6:
     resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -2319,6 +2329,9 @@ packages:
 
   caniuse-lite@1.0.30001832:
     resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
+
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -2474,44 +2487,44 @@ packages:
     resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
-  cspell-config-lib@10.6.0:
-    resolution: {integrity: sha512-/6IVSIq7A6AtS9mpZhStLump/5GKbaifBJBVJ7kprfAwLbCfWREoT7kwZRFJaOZSSJCO6Mvuk+UysDCRDtRssg==}
+  cspell-config-lib@10.7.0:
+    resolution: {integrity: sha512-ug16l4PQix5Ux/qJNfivgvW/m6nQ80Yx8gbqJjjJ1A82kqYDQcLd3xno8iaLoOcQ5mILcmIcStZkVCptdT1yUA==}
     engines: {node: '>=22.18.0'}
 
-  cspell-dictionary@10.6.0:
-    resolution: {integrity: sha512-erzwwga88qKb5K8m7KPuWWO3YRo4/lCm2yzSLO7/Ce8nMOtNVCz1akAlPI8jD+34Q0LKw+cjOPcVwfeuRfHC1w==}
+  cspell-dictionary@10.7.0:
+    resolution: {integrity: sha512-/4RZkPwSsuwRyA/fSQDEq8jR1jf1FJiGuUOmlJo9clNhIAoWWe73c6osZzQqwtzJoRtF+tfNPrPiCm6tyD3M9Q==}
     engines: {node: '>=22.18.0'}
 
-  cspell-gitignore@10.6.0:
-    resolution: {integrity: sha512-46wHLwFONB6fatOrGHoDzMICpwfVBZT0pUov9DiyWTbaJ7vc+9urjKfDd8M+5sIRPLOpECruvAj9F6WiRgWH8g==}
-    engines: {node: '>=22.18.0'}
-    hasBin: true
-
-  cspell-glob@10.6.0:
-    resolution: {integrity: sha512-Ktn7gviyf2oYmYqqaX+E4srHtu1J71J3aClFv/7AMGbNci9B1x8ZXx+R+7pebnKuj7yMdFy9unfs4460s8+Hhg==}
-    engines: {node: '>=22.18.0'}
-
-  cspell-grammar@10.6.0:
-    resolution: {integrity: sha512-Nojtr+tvEVYwJZIu7AMQlikzsuSLZxmPLW/rfnpIFe/r6ZKue/5KFfIAItipE6kCWfqTnEFSeeX1v1W+X2/SSg==}
+  cspell-gitignore@10.7.0:
+    resolution: {integrity: sha512-J8BPtXesJH9rgdHbSVidmUi/D8QpXDGrX78dEJv504wuFWwYexu7tPaNKP2q2lhe0YNcN+3pkATLcIgbMQdLAw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
-  cspell-io@10.6.0:
-    resolution: {integrity: sha512-pNLId+fnslvTnVgqlrkbf9N5blKUkclilCzIH/jTW0+6XAQBjWk+LPYZrCP2f66XtICtnkz/4HMM9SnzWryRbA==}
+  cspell-glob@10.7.0:
+    resolution: {integrity: sha512-+W2GJsWbblPLSnZaniokdviwdFsfs9hTYexUTVXjMQF9PjeWum8r+sCmYxP4kpOfO3dM8aeAZfKFIm1ErJOeMw==}
     engines: {node: '>=22.18.0'}
 
-  cspell-lib@10.6.0:
-    resolution: {integrity: sha512-6meCLhMFfxYNG3/DnsjDEcX7e/f7bQ2PlE0xz/afb7wosNrjWaHEjtbXH6iHlB8dxCv3ArAMgL5pNP73fNEc6A==}
+  cspell-grammar@10.7.0:
+    resolution: {integrity: sha512-oVH6BQe5NQz8cqClXer0TTPWrs4EAhQipT+35rcSkx0rOkKqBXPox/x4z0wg+/kKtuOzQJN8CBLJIQtFBI4YKQ==}
+    engines: {node: '>=22.18.0'}
+    hasBin: true
+
+  cspell-io@10.7.0:
+    resolution: {integrity: sha512-V1n0iarOlbh74lCB/IUaXoUd3PtPFE2USngZqRn3T+DT6fPXfZzDTaO+kXoTBfyM2bcrLeIsm0i2+jYgPeV4MA==}
     engines: {node: '>=22.18.0'}
 
-  cspell-trie-lib@10.6.0:
-    resolution: {integrity: sha512-wLUqpTl1HPqDmsjn1MrGNcA6+iBMxmZF9DJt8M90eH181fvxs6geb96JFy3nzWVrOWMOnFaYQtK2aNKGbmqsDw==}
+  cspell-lib@10.7.0:
+    resolution: {integrity: sha512-vSlOY5WQL+FtvZURR1RHbMKA13q1xfzylv7AObe4eX2zArZXPv5R+KxJ7dFNkQEX9onFkm7sExJ+FJ8LDyLY/w==}
+    engines: {node: '>=22.18.0'}
+
+  cspell-trie-lib@10.7.0:
+    resolution: {integrity: sha512-I974rjJSZSPAjudNysEQFnD+/xrNwYOMXaQKKYi2PFuQVoFLO51luNZV+WX5x8i/FyoWEoL30BsH0SVVCKBjRA==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
-      '@cspell/cspell-types': 10.6.0
+      '@cspell/cspell-types': 10.7.0
 
-  cspell@10.6.0:
-    resolution: {integrity: sha512-MGxaUTMYZmldg41nao2D4ToSBUi1aDPROmxN7vQlB7msHp5s2zlM9klYIazlygY+OwkX/adYLY1VOFsPQPMlbA==}
+  cspell@10.7.0:
+    resolution: {integrity: sha512-FsWEEjv/96sm/s+B7rNyfpn75JR7Aj/T1NHmItKWh6+Tsw9WqWHfAAAT7wU3i7EoBFQnXU/3oQScdgen4maufg==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -2761,6 +2774,9 @@ packages:
   electron-to-chromium@1.5.502:
     resolution: {integrity: sha512-mqv/yBd8LSKEYWH0Nbn4LvRLsb6AKTo/0EaUYQDG8Jv+UF5e94eHNka+gpf8IBQbftXiYe3l/yEn9mBCcN4X5w==}
 
+  electron-to-chromium@1.5.513:
+    resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
+
   encodeurl@2.0.3:
     resolution: {integrity: sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==}
     engines: {node: '>= 0.8'}
@@ -2770,6 +2786,10 @@ packages:
 
   enhanced-resolve@5.27.2:
     resolution: {integrity: sha512-Cpp3nuaI7ZdgEsvVP6zzk08uxrfGTSUnDwijv6PZfe8qHjcUYv5X9bJF71WTt5HwOeaeVandf9zACK4jcWroNw==}
+    engines: {node: '>=10.13.0'}
+
+  enhanced-resolve@5.27.3:
+    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
   entities@4.5.0:
@@ -3005,8 +3025,8 @@ packages:
       debug:
         optional: true
 
-  form-data@4.0.6:
-    resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
+  form-data@4.0.7:
+    resolution: {integrity: sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==}
     engines: {node: '>= 6'}
 
   format@0.2.2:
@@ -3859,6 +3879,10 @@ packages:
     resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
     engines: {node: '>=18'}
 
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+    engines: {node: '>=18'}
+
   normalize-path@3.0.0:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
     engines: {node: '>=0.10.0'}
@@ -4038,10 +4062,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   pump@3.0.3:
     resolution: {integrity: sha512-todwxLMY7/heScKmntwQG8CXVkWUOdYxIvY2s0VWAAMh/nd8SoYiRaKjlr7+iCs984f2P8zvrfWcDDYVb73NfA==}
@@ -4897,8 +4917,8 @@ packages:
       react-dom: ~19.3.1
       react-server-dom-webpack: '>=19.3.0'
 
-  watchpack@2.6.4:
-    resolution: {integrity: sha512-5H3Tce2GfzWbcr9VnSqyak2whFaONw4BdmI5BDnMXold4qSlCFd64XaMQESRh2vkDKmdUkv6rUo17UvZ9f9nXw==}
+  watchpack@2.8.1:
+    resolution: {integrity: sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg==}
     engines: {node: '>=10.13.0'}
 
   web-namespaces@2.0.1:
@@ -4915,8 +4935,8 @@ packages:
     resolution: {integrity: sha512-EIMmPVvNI0CYXyRPp34F2Qk7W37/BZVZIofS6LAUnrNjCVahS+hO4mxwFJDjQjODTGZDtVzLYoN2+1dYkhk9qA==}
     engines: {node: '>=10.13.0'}
 
-  webpack-sources@3.8.0:
-    resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
+  webpack-sources@3.8.1:
+    resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
   webpack-virtual-modules@0.6.2:
@@ -4985,148 +5005,149 @@ snapshots:
       package-manager-detector: 1.10.0
       tinyexec: 1.5.1
 
-  '@aws-sdk/checksums@3.1002.9':
+  '@aws-sdk/checksums@3.1003.0':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1181.0':
+  '@aws-sdk/client-s3@3.1185.0':
     dependencies:
-      '@aws-sdk/checksums': 3.1002.9
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/credential-provider-node': 3.972.102
-      '@aws-sdk/middleware-sdk-s3': 3.972.95
+      '@aws-sdk/checksums': 3.1003.0
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/credential-provider-node': 3.973.2
+      '@aws-sdk/middleware-sdk-s3': 3.972.98
       '@aws-sdk/signature-v4-multi-region': 3.996.53
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/core@3.981.4':
+  '@aws-sdk/core@3.982.2':
     dependencies:
       '@aws-sdk/types': 3.975.2
       '@aws-sdk/xml-builder': 3.972.45
       '@aws/lambda-invoke-store': 0.3.0
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/signature-v4': 5.7.6
       '@smithy/types': 4.21.0
       bowser: 2.15.1
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-env@3.972.88':
+  '@aws-sdk/credential-provider-env@3.972.91':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-http@3.972.91':
+  '@aws-sdk/credential-provider-http@3.973.2':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-ini@3.973.35':
+  '@aws-sdk/credential-provider-ini@3.974.2':
     dependencies:
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/credential-provider-env': 3.972.88
-      '@aws-sdk/credential-provider-http': 3.972.91
-      '@aws-sdk/credential-provider-login': 3.972.96
-      '@aws-sdk/credential-provider-process': 3.972.88
-      '@aws-sdk/credential-provider-sso': 3.973.32
-      '@aws-sdk/credential-provider-web-identity': 3.972.94
-      '@aws-sdk/nested-clients': 3.998.7
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/credential-provider-env': 3.972.91
+      '@aws-sdk/credential-provider-http': 3.973.2
+      '@aws-sdk/credential-provider-login': 3.973.2
+      '@aws-sdk/credential-provider-process': 3.972.91
+      '@aws-sdk/credential-provider-sso': 3.974.2
+      '@aws-sdk/credential-provider-web-identity': 3.973.2
+      '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/credential-provider-imds': 4.6.0
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-login@3.972.96':
+  '@aws-sdk/credential-provider-login@3.973.2':
     dependencies:
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/nested-clients': 3.998.7
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-node@3.972.102':
+  '@aws-sdk/credential-provider-node@3.973.2':
     dependencies:
-      '@aws-sdk/credential-provider-env': 3.972.88
-      '@aws-sdk/credential-provider-http': 3.972.91
-      '@aws-sdk/credential-provider-ini': 3.973.35
-      '@aws-sdk/credential-provider-process': 3.972.88
-      '@aws-sdk/credential-provider-sso': 3.973.32
-      '@aws-sdk/credential-provider-web-identity': 3.972.94
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/credential-provider-env': 3.972.91
+      '@aws-sdk/credential-provider-http': 3.973.2
+      '@aws-sdk/credential-provider-ini': 3.974.2
+      '@aws-sdk/credential-provider-process': 3.972.91
+      '@aws-sdk/credential-provider-sso': 3.974.2
+      '@aws-sdk/credential-provider-web-identity': 3.973.2
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/credential-provider-imds': 4.6.0
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-process@3.972.88':
+  '@aws-sdk/credential-provider-process@3.972.91':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-sso@3.973.32':
+  '@aws-sdk/credential-provider-sso@3.974.2':
     dependencies:
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/nested-clients': 3.998.7
-      '@aws-sdk/token-providers': 3.1188.0
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/nested-clients': 3.998.10
+      '@aws-sdk/token-providers': 3.1194.0
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/credential-provider-web-identity@3.972.94':
+  '@aws-sdk/credential-provider-web-identity@3.973.2':
     dependencies:
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/nested-clients': 3.998.7
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/lib-storage@3.1181.0(@aws-sdk/client-s3@3.1181.0)':
+  '@aws-sdk/lib-storage@3.1185.0(@aws-sdk/client-s3@3.1185.0)':
     dependencies:
-      '@aws-sdk/client-s3': 3.1181.0
-      '@smithy/core': 3.42.1
+      '@aws-sdk/client-s3': 3.1185.0
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       buffer: 5.6.0
       events: 3.3.0
       stream-browserify: 3.0.0
       tslib: 2.9.1
 
-  '@aws-sdk/middleware-sdk-s3@3.972.95':
+  '@aws-sdk/middleware-sdk-s3@3.972.98':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/signature-v4-multi-region': 3.996.53
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/nested-clients@3.998.7':
+  '@aws-sdk/nested-clients@3.998.10':
     dependencies:
-      '@aws-sdk/core': 3.981.4
+      '@aws-sdk/core': 3.982.2
       '@aws-sdk/signature-v4-multi-region': 3.996.53
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.21.0
@@ -5139,12 +5160,12 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/token-providers@3.1188.0':
+  '@aws-sdk/token-providers@3.1194.0':
     dependencies:
-      '@aws-sdk/core': 3.981.4
-      '@aws-sdk/nested-clients': 3.998.7
+      '@aws-sdk/core': 3.982.2
+      '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.2
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
@@ -5426,227 +5447,227 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       react-is: 17.0.2
 
-  '@cspell/cspell-bundled-dicts@10.6.0':
+  '@cspell/cspell-bundled-dicts@10.7.0':
     dependencies:
-      '@cspell/dict-ada': 4.1.1
-      '@cspell/dict-al': 1.1.1
-      '@cspell/dict-aws': 4.0.17
-      '@cspell/dict-bash': 4.2.3
-      '@cspell/dict-companies': 3.2.14
-      '@cspell/dict-cpp': 7.2.1
-      '@cspell/dict-cryptocurrencies': 5.0.5
-      '@cspell/dict-csharp': 4.0.8
-      '@cspell/dict-css': 4.1.2
-      '@cspell/dict-dart': 2.3.2
-      '@cspell/dict-data-science': 2.0.17
-      '@cspell/dict-django': 4.1.7
-      '@cspell/dict-docker': 1.1.17
-      '@cspell/dict-dotnet': 5.0.15
-      '@cspell/dict-elixir': 4.0.8
-      '@cspell/dict-en-common-misspellings': 2.2.7
-      '@cspell/dict-en-gb-mit': 3.1.32
-      '@cspell/dict-en_us': 4.4.43
-      '@cspell/dict-filetypes': 3.0.18
-      '@cspell/dict-flutter': 1.1.1
-      '@cspell/dict-fonts': 4.0.6
-      '@cspell/dict-fsharp': 1.1.1
-      '@cspell/dict-fullstack': 3.2.9
-      '@cspell/dict-gaming-terms': 1.1.3
-      '@cspell/dict-git': 3.1.1
-      '@cspell/dict-golang': 6.0.30
-      '@cspell/dict-google': 1.0.9
-      '@cspell/dict-haskell': 4.0.6
-      '@cspell/dict-html': 4.0.16
-      '@cspell/dict-html-symbol-entities': 4.0.5
-      '@cspell/dict-java': 5.0.12
-      '@cspell/dict-julia': 1.1.1
-      '@cspell/dict-k8s': 1.0.13
-      '@cspell/dict-kotlin': 1.1.1
-      '@cspell/dict-latex': 5.1.0
-      '@cspell/dict-lorem-ipsum': 4.0.5
-      '@cspell/dict-lua': 4.0.8
-      '@cspell/dict-makefile': 1.0.5
-      '@cspell/dict-markdown': 2.0.18(@cspell/dict-css@4.1.2)(@cspell/dict-html-symbol-entities@4.0.5)(@cspell/dict-html@4.0.16)(@cspell/dict-typescript@3.2.3)
-      '@cspell/dict-monkeyc': 1.1.2
-      '@cspell/dict-node': 5.0.9
-      '@cspell/dict-npm': 5.2.59
-      '@cspell/dict-php': 4.1.3
-      '@cspell/dict-powershell': 5.0.17
-      '@cspell/dict-public-licenses': 2.0.17
-      '@cspell/dict-python': 4.5.4
-      '@cspell/dict-r': 2.1.1
-      '@cspell/dict-ruby': 5.1.4
-      '@cspell/dict-rust': 4.1.2
-      '@cspell/dict-scala': 5.0.11
-      '@cspell/dict-shell': 1.2.0
-      '@cspell/dict-software-terms': 5.4.11
-      '@cspell/dict-sql': 2.2.1
-      '@cspell/dict-svelte': 1.0.7
-      '@cspell/dict-swift': 2.0.6
-      '@cspell/dict-terraform': 1.1.4
-      '@cspell/dict-typescript': 3.2.3
-      '@cspell/dict-vue': 3.0.5
-      '@cspell/dict-zig': 1.0.0
+      '@cspell/dict-ada': 4.1.2
+      '@cspell/dict-al': 1.1.2
+      '@cspell/dict-aws': 4.0.18
+      '@cspell/dict-bash': 4.2.4
+      '@cspell/dict-companies': 3.2.15
+      '@cspell/dict-cpp': 7.2.3
+      '@cspell/dict-cryptocurrencies': 5.0.6
+      '@cspell/dict-csharp': 4.0.9
+      '@cspell/dict-css': 4.1.4
+      '@cspell/dict-dart': 2.3.3
+      '@cspell/dict-data-science': 2.0.18
+      '@cspell/dict-django': 4.1.8
+      '@cspell/dict-docker': 1.1.18
+      '@cspell/dict-dotnet': 5.0.17
+      '@cspell/dict-elixir': 4.0.9
+      '@cspell/dict-en-common-misspellings': 2.2.10
+      '@cspell/dict-en-gb-mit': 3.1.35
+      '@cspell/dict-en_us': 4.4.46
+      '@cspell/dict-filetypes': 3.0.19
+      '@cspell/dict-flutter': 1.1.2
+      '@cspell/dict-fonts': 4.0.7
+      '@cspell/dict-fsharp': 1.1.2
+      '@cspell/dict-fullstack': 3.2.11
+      '@cspell/dict-gaming-terms': 1.1.5
+      '@cspell/dict-git': 3.1.4
+      '@cspell/dict-golang': 6.0.31
+      '@cspell/dict-google': 1.0.10
+      '@cspell/dict-haskell': 4.0.7
+      '@cspell/dict-html': 4.0.17
+      '@cspell/dict-html-symbol-entities': 4.0.6
+      '@cspell/dict-java': 5.0.13
+      '@cspell/dict-julia': 1.1.2
+      '@cspell/dict-k8s': 1.0.14
+      '@cspell/dict-kotlin': 1.1.2
+      '@cspell/dict-latex': 5.1.1
+      '@cspell/dict-lorem-ipsum': 4.0.6
+      '@cspell/dict-lua': 4.0.9
+      '@cspell/dict-makefile': 1.0.6
+      '@cspell/dict-markdown': 2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)
+      '@cspell/dict-monkeyc': 1.1.3
+      '@cspell/dict-node': 5.0.10
+      '@cspell/dict-npm': 5.2.62
+      '@cspell/dict-php': 4.1.4
+      '@cspell/dict-powershell': 5.0.18
+      '@cspell/dict-public-licenses': 2.0.18
+      '@cspell/dict-python': 4.5.5
+      '@cspell/dict-r': 2.1.2
+      '@cspell/dict-ruby': 5.1.5
+      '@cspell/dict-rust': 4.1.3
+      '@cspell/dict-scala': 5.0.12
+      '@cspell/dict-shell': 1.2.1
+      '@cspell/dict-software-terms': 5.4.16
+      '@cspell/dict-sql': 2.2.2
+      '@cspell/dict-svelte': 1.0.8
+      '@cspell/dict-swift': 2.0.7
+      '@cspell/dict-terraform': 1.1.5
+      '@cspell/dict-typescript': 3.2.4
+      '@cspell/dict-vue': 3.0.6
+      '@cspell/dict-zig': 1.0.1
 
-  '@cspell/cspell-json-reporter@10.6.0':
+  '@cspell/cspell-json-reporter@10.7.0':
     dependencies:
-      '@cspell/cspell-types': 10.6.0
+      '@cspell/cspell-types': 10.7.0
 
-  '@cspell/cspell-performance-monitor@10.6.0': {}
+  '@cspell/cspell-performance-monitor@10.7.0': {}
 
-  '@cspell/cspell-pipe@10.6.0': {}
+  '@cspell/cspell-pipe@10.7.0': {}
 
-  '@cspell/cspell-resolver@10.6.0':
+  '@cspell/cspell-resolver@10.7.0':
     dependencies:
       global-directory: 5.0.0
 
-  '@cspell/cspell-service-bus@10.6.0': {}
+  '@cspell/cspell-service-bus@10.7.0': {}
 
-  '@cspell/cspell-types@10.6.0': {}
+  '@cspell/cspell-types@10.7.0': {}
 
-  '@cspell/cspell-worker@10.6.0':
+  '@cspell/cspell-worker@10.7.0':
     dependencies:
-      cspell-lib: 10.6.0
+      cspell-lib: 10.7.0
 
-  '@cspell/dict-ada@4.1.1': {}
+  '@cspell/dict-ada@4.1.2': {}
 
-  '@cspell/dict-al@1.1.1': {}
+  '@cspell/dict-al@1.1.2': {}
 
-  '@cspell/dict-aws@4.0.17': {}
+  '@cspell/dict-aws@4.0.18': {}
 
-  '@cspell/dict-bash@4.2.3':
+  '@cspell/dict-bash@4.2.4':
     dependencies:
-      '@cspell/dict-shell': 1.2.0
+      '@cspell/dict-shell': 1.2.1
 
-  '@cspell/dict-companies@3.2.14': {}
+  '@cspell/dict-companies@3.2.15': {}
 
-  '@cspell/dict-cpp@7.2.1': {}
+  '@cspell/dict-cpp@7.2.3': {}
 
-  '@cspell/dict-cryptocurrencies@5.0.5': {}
+  '@cspell/dict-cryptocurrencies@5.0.6': {}
 
-  '@cspell/dict-csharp@4.0.8': {}
+  '@cspell/dict-csharp@4.0.9': {}
 
-  '@cspell/dict-css@4.1.2': {}
+  '@cspell/dict-css@4.1.4': {}
 
-  '@cspell/dict-dart@2.3.2': {}
+  '@cspell/dict-dart@2.3.3': {}
 
-  '@cspell/dict-data-science@2.0.17': {}
+  '@cspell/dict-data-science@2.0.18': {}
 
-  '@cspell/dict-django@4.1.7': {}
+  '@cspell/dict-django@4.1.8': {}
 
-  '@cspell/dict-docker@1.1.17': {}
+  '@cspell/dict-docker@1.1.18': {}
 
-  '@cspell/dict-dotnet@5.0.15': {}
+  '@cspell/dict-dotnet@5.0.17': {}
 
-  '@cspell/dict-elixir@4.0.8': {}
+  '@cspell/dict-elixir@4.0.9': {}
 
-  '@cspell/dict-en-common-misspellings@2.2.7': {}
+  '@cspell/dict-en-common-misspellings@2.2.10': {}
 
-  '@cspell/dict-en-gb-mit@3.1.32': {}
+  '@cspell/dict-en-gb-mit@3.1.35': {}
 
-  '@cspell/dict-en_us@4.4.43': {}
+  '@cspell/dict-en_us@4.4.46': {}
 
-  '@cspell/dict-filetypes@3.0.18': {}
+  '@cspell/dict-filetypes@3.0.19': {}
 
-  '@cspell/dict-flutter@1.1.1': {}
+  '@cspell/dict-flutter@1.1.2': {}
 
-  '@cspell/dict-fonts@4.0.6': {}
+  '@cspell/dict-fonts@4.0.7': {}
 
-  '@cspell/dict-fsharp@1.1.1': {}
+  '@cspell/dict-fsharp@1.1.2': {}
 
-  '@cspell/dict-fullstack@3.2.9': {}
+  '@cspell/dict-fullstack@3.2.11': {}
 
-  '@cspell/dict-gaming-terms@1.1.3': {}
+  '@cspell/dict-gaming-terms@1.1.5': {}
 
-  '@cspell/dict-git@3.1.1': {}
+  '@cspell/dict-git@3.1.4': {}
 
-  '@cspell/dict-golang@6.0.30': {}
+  '@cspell/dict-golang@6.0.31': {}
 
-  '@cspell/dict-google@1.0.9': {}
+  '@cspell/dict-google@1.0.10': {}
 
-  '@cspell/dict-haskell@4.0.6': {}
+  '@cspell/dict-haskell@4.0.7': {}
 
-  '@cspell/dict-html-symbol-entities@4.0.5': {}
+  '@cspell/dict-html-symbol-entities@4.0.6': {}
 
-  '@cspell/dict-html@4.0.16': {}
+  '@cspell/dict-html@4.0.17': {}
 
-  '@cspell/dict-java@5.0.12': {}
+  '@cspell/dict-java@5.0.13': {}
 
-  '@cspell/dict-julia@1.1.1': {}
+  '@cspell/dict-julia@1.1.2': {}
 
-  '@cspell/dict-k8s@1.0.13': {}
+  '@cspell/dict-k8s@1.0.14': {}
 
-  '@cspell/dict-kotlin@1.1.1': {}
+  '@cspell/dict-kotlin@1.1.2': {}
 
-  '@cspell/dict-latex@5.1.0': {}
+  '@cspell/dict-latex@5.1.1': {}
 
-  '@cspell/dict-lorem-ipsum@4.0.5': {}
+  '@cspell/dict-lorem-ipsum@4.0.6': {}
 
-  '@cspell/dict-lua@4.0.8': {}
+  '@cspell/dict-lua@4.0.9': {}
 
-  '@cspell/dict-makefile@1.0.5': {}
+  '@cspell/dict-makefile@1.0.6': {}
 
-  '@cspell/dict-markdown@2.0.18(@cspell/dict-css@4.1.2)(@cspell/dict-html-symbol-entities@4.0.5)(@cspell/dict-html@4.0.16)(@cspell/dict-typescript@3.2.3)':
+  '@cspell/dict-markdown@2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)':
     dependencies:
-      '@cspell/dict-css': 4.1.2
-      '@cspell/dict-html': 4.0.16
-      '@cspell/dict-html-symbol-entities': 4.0.5
-      '@cspell/dict-typescript': 3.2.3
+      '@cspell/dict-css': 4.1.4
+      '@cspell/dict-html': 4.0.17
+      '@cspell/dict-html-symbol-entities': 4.0.6
+      '@cspell/dict-typescript': 3.2.4
 
-  '@cspell/dict-monkeyc@1.1.2': {}
+  '@cspell/dict-monkeyc@1.1.3': {}
 
-  '@cspell/dict-node@5.0.9': {}
+  '@cspell/dict-node@5.0.10': {}
 
-  '@cspell/dict-npm@5.2.59': {}
+  '@cspell/dict-npm@5.2.62': {}
 
-  '@cspell/dict-php@4.1.3': {}
+  '@cspell/dict-php@4.1.4': {}
 
-  '@cspell/dict-powershell@5.0.17': {}
+  '@cspell/dict-powershell@5.0.18': {}
 
-  '@cspell/dict-public-licenses@2.0.17': {}
+  '@cspell/dict-public-licenses@2.0.18': {}
 
-  '@cspell/dict-python@4.5.4':
+  '@cspell/dict-python@4.5.5':
     dependencies:
-      '@cspell/dict-data-science': 2.0.17
+      '@cspell/dict-data-science': 2.0.18
 
-  '@cspell/dict-r@2.1.1': {}
+  '@cspell/dict-r@2.1.2': {}
 
-  '@cspell/dict-ruby@5.1.4': {}
+  '@cspell/dict-ruby@5.1.5': {}
 
-  '@cspell/dict-rust@4.1.2': {}
+  '@cspell/dict-rust@4.1.3': {}
 
-  '@cspell/dict-scala@5.0.11': {}
+  '@cspell/dict-scala@5.0.12': {}
 
-  '@cspell/dict-shell@1.2.0': {}
+  '@cspell/dict-shell@1.2.1': {}
 
-  '@cspell/dict-software-terms@5.4.11': {}
+  '@cspell/dict-software-terms@5.4.16': {}
 
-  '@cspell/dict-sql@2.2.1': {}
+  '@cspell/dict-sql@2.2.2': {}
 
-  '@cspell/dict-svelte@1.0.7': {}
+  '@cspell/dict-svelte@1.0.8': {}
 
-  '@cspell/dict-swift@2.0.6': {}
+  '@cspell/dict-swift@2.0.7': {}
 
-  '@cspell/dict-terraform@1.1.4': {}
+  '@cspell/dict-terraform@1.1.5': {}
 
-  '@cspell/dict-typescript@3.2.3': {}
+  '@cspell/dict-typescript@3.2.4': {}
 
-  '@cspell/dict-vue@3.0.5': {}
+  '@cspell/dict-vue@3.0.6': {}
 
-  '@cspell/dict-zig@1.0.0': {}
+  '@cspell/dict-zig@1.0.1': {}
 
-  '@cspell/dynamic-import@10.6.0':
+  '@cspell/dynamic-import@10.7.0':
     dependencies:
-      '@cspell/url': 10.6.0
+      '@cspell/url': 10.7.0
       import-meta-resolve: 4.2.0
 
-  '@cspell/filetypes@10.6.0':
+  '@cspell/filetypes@10.7.0':
     dependencies:
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
 
-  '@cspell/rpc@10.6.0': {}
+  '@cspell/rpc@10.7.0': {}
 
-  '@cspell/url@10.6.0': {}
+  '@cspell/url@10.7.0': {}
 
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
@@ -6718,32 +6739,32 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@smithy/core@3.42.1':
+  '@smithy/core@3.43.3':
     dependencies:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/credential-provider-imds@4.6.0':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/fetch-http-handler@5.8.1':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/node-http-handler@4.14.2':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/signature-v4@5.7.6':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
@@ -6755,7 +6776,7 @@ snapshots:
 
   '@stitches/core@1.2.8': {}
 
-  '@streetsidesoftware/auto-resolve-map@1.0.1': {}
+  '@streetsidesoftware/auto-resolve-map@1.0.2': {}
 
   '@streetsidesoftware/unindent@1.0.1': {}
 
@@ -7475,12 +7496,11 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.21.1:
+  axios@1.22.0:
     dependencies:
       follow-redirects: 1.16.3
-      form-data: 4.0.6
+      form-data: 4.0.7
       https-proxy-agent: 5.0.1
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -7492,6 +7512,8 @@ snapshots:
   base64-js@1.5.1: {}
 
   baseline-browser-mapping@2.11.43: {}
+
+  baseline-browser-mapping@2.11.46: {}
 
   big-integer@1.6.52: {}
 
@@ -7541,6 +7563,14 @@ snapshots:
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
+  browserslist@4.30.0:
+    dependencies:
+      baseline-browser-mapping: 2.11.46
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+
   buffer-crc32@0.2.13: {}
 
   buffer-from@1.1.2: {}
@@ -7583,6 +7613,8 @@ snapshots:
   camelcase@6.3.0: {}
 
   caniuse-lite@1.0.30001832: {}
+
+  caniuse-lite@1.0.30001835: {}
 
   ccount@2.0.1: {}
 
@@ -7705,61 +7737,61 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  cspell-config-lib@10.6.0:
+  cspell-config-lib@10.7.0:
     dependencies:
-      '@cspell/cspell-types': 10.6.0
+      '@cspell/cspell-types': 10.7.0
       comment-json: 5.0.0
       smol-toml: 1.9.1
       yaml: 2.9.1
 
-  cspell-dictionary@10.6.0:
+  cspell-dictionary@10.7.0:
     dependencies:
-      '@cspell/cspell-performance-monitor': 10.6.0
-      '@cspell/cspell-pipe': 10.6.0
-      '@cspell/cspell-types': 10.6.0
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
-      cspell-trie-lib: 10.6.0(@cspell/cspell-types@10.6.0)
+      '@cspell/cspell-performance-monitor': 10.7.0
+      '@cspell/cspell-pipe': 10.7.0
+      '@cspell/cspell-types': 10.7.0
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
+      cspell-trie-lib: 10.7.0(@cspell/cspell-types@10.7.0)
       fast-equals: 6.4.4
 
-  cspell-gitignore@10.6.0:
+  cspell-gitignore@10.7.0:
     dependencies:
-      '@cspell/url': 10.6.0
-      cspell-glob: 10.6.0
-      cspell-io: 10.6.0
+      '@cspell/url': 10.7.0
+      cspell-glob: 10.7.0
+      cspell-io: 10.7.0
 
-  cspell-glob@10.6.0:
+  cspell-glob@10.7.0:
     dependencies:
-      '@cspell/url': 10.6.0
+      '@cspell/url': 10.7.0
       picomatch: 4.0.7
 
-  cspell-grammar@10.6.0:
+  cspell-grammar@10.7.0:
     dependencies:
-      '@cspell/cspell-pipe': 10.6.0
-      '@cspell/cspell-types': 10.6.0
+      '@cspell/cspell-pipe': 10.7.0
+      '@cspell/cspell-types': 10.7.0
 
-  cspell-io@10.6.0:
+  cspell-io@10.7.0:
     dependencies:
-      '@cspell/cspell-service-bus': 10.6.0
-      '@cspell/url': 10.6.0
+      '@cspell/cspell-service-bus': 10.7.0
+      '@cspell/url': 10.7.0
 
-  cspell-lib@10.6.0:
+  cspell-lib@10.7.0:
     dependencies:
-      '@cspell/cspell-bundled-dicts': 10.6.0
-      '@cspell/cspell-performance-monitor': 10.6.0
-      '@cspell/cspell-pipe': 10.6.0
-      '@cspell/cspell-resolver': 10.6.0
-      '@cspell/cspell-types': 10.6.0
-      '@cspell/dynamic-import': 10.6.0
-      '@cspell/filetypes': 10.6.0
-      '@cspell/rpc': 10.6.0
-      '@cspell/url': 10.6.0
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
-      cspell-config-lib: 10.6.0
-      cspell-dictionary: 10.6.0
-      cspell-glob: 10.6.0
-      cspell-grammar: 10.6.0
-      cspell-io: 10.6.0
-      cspell-trie-lib: 10.6.0(@cspell/cspell-types@10.6.0)
+      '@cspell/cspell-bundled-dicts': 10.7.0
+      '@cspell/cspell-performance-monitor': 10.7.0
+      '@cspell/cspell-pipe': 10.7.0
+      '@cspell/cspell-resolver': 10.7.0
+      '@cspell/cspell-types': 10.7.0
+      '@cspell/dynamic-import': 10.7.0
+      '@cspell/filetypes': 10.7.0
+      '@cspell/rpc': 10.7.0
+      '@cspell/url': 10.7.0
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
+      cspell-config-lib: 10.7.0
+      cspell-dictionary: 10.7.0
+      cspell-glob: 10.7.0
+      cspell-grammar: 10.7.0
+      cspell-io: 10.7.0
+      cspell-trie-lib: 10.7.0(@cspell/cspell-types@10.7.0)
       env-paths: 4.0.0
       gensequence: 8.0.8
       import-fresh: 4.0.1
@@ -7768,30 +7800,30 @@ snapshots:
       vscode-uri: 3.2.0
       xdg-basedir: 5.1.0
 
-  cspell-trie-lib@10.6.0(@cspell/cspell-types@10.6.0):
+  cspell-trie-lib@10.7.0(@cspell/cspell-types@10.7.0):
     dependencies:
-      '@cspell/cspell-types': 10.6.0
+      '@cspell/cspell-types': 10.7.0
 
-  cspell@10.6.0:
+  cspell@10.7.0:
     dependencies:
-      '@cspell/cspell-json-reporter': 10.6.0
-      '@cspell/cspell-performance-monitor': 10.6.0
-      '@cspell/cspell-pipe': 10.6.0
-      '@cspell/cspell-types': 10.6.0
-      '@cspell/cspell-worker': 10.6.0
-      '@cspell/dynamic-import': 10.6.0
-      '@cspell/url': 10.6.0
+      '@cspell/cspell-json-reporter': 10.7.0
+      '@cspell/cspell-performance-monitor': 10.7.0
+      '@cspell/cspell-pipe': 10.7.0
+      '@cspell/cspell-types': 10.7.0
+      '@cspell/cspell-worker': 10.7.0
+      '@cspell/dynamic-import': 10.7.0
+      '@cspell/url': 10.7.0
       '@streetsidesoftware/unindent': 1.0.1
       ansi-regex: 6.6.0
       chalk: 6.0.1
       chalk-template: 1.1.3
       commander: 15.1.0
-      cspell-config-lib: 10.6.0
-      cspell-dictionary: 10.6.0
-      cspell-gitignore: 10.6.0
-      cspell-glob: 10.6.0
-      cspell-io: 10.6.0
-      cspell-lib: 10.6.0
+      cspell-config-lib: 10.7.0
+      cspell-dictionary: 10.7.0
+      cspell-gitignore: 10.7.0
+      cspell-glob: 10.7.0
+      cspell-io: 10.7.0
+      cspell-lib: 10.7.0
       flatted: 3.6.1
       semver: 7.8.6
       tinyglobby: 0.2.17
@@ -8052,6 +8084,8 @@ snapshots:
 
   electron-to-chromium@1.5.502: {}
 
+  electron-to-chromium@1.5.513: {}
+
   encodeurl@2.0.3: {}
 
   end-of-stream@1.4.5:
@@ -8059,6 +8093,11 @@ snapshots:
       once: 1.4.0
 
   enhanced-resolve@5.27.2:
+    dependencies:
+      graceful-fs: 4.2.12
+      tapable: 2.3.6
+
+  enhanced-resolve@5.27.3:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.6
@@ -8364,7 +8403,7 @@ snapshots:
 
   follow-redirects@1.16.3: {}
 
-  form-data@4.0.6:
+  form-data@4.0.7:
     dependencies:
       asynckit: 0.4.0
       combined-stream: 1.0.8
@@ -9569,6 +9608,8 @@ snapshots:
 
   node-releases@2.0.67: {}
 
+  node-releases@2.0.70: {}
+
   normalize-path@3.0.0: {}
 
   nuqs@2.10.3(react-router-dom@7.18.7(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
@@ -9715,8 +9756,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   pump@3.0.3:
     dependencies:
@@ -10575,6 +10614,12 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
+    dependencies:
+      browserslist: 4.30.0
+      escalade: 3.2.0
+      picocolors: 1.1.1
+
   urlpattern-polyfill@10.1.0: {}
 
   use-sync-external-store@1.7.0(react@19.3.1):
@@ -10808,7 +10853,7 @@ snapshots:
       - tsx
       - yaml
 
-  watchpack@2.6.4:
+  watchpack@2.8.1:
     dependencies:
       graceful-fs: 4.2.12
 
@@ -10820,7 +10865,7 @@ snapshots:
 
   webpack-sources@3.6.0: {}
 
-  webpack-sources@3.8.0: {}
+  webpack-sources@3.8.1: {}
 
   webpack-virtual-modules@0.6.2: {}
 
@@ -10833,9 +10878,9 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.19.2
       acorn-import-phases: 1.0.4(acorn@8.19.2)
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.2
+      enhanced-resolve: 5.27.3
       es-module-lexer: 2.3.2
       eslint-scope: 5.1.1
       events: 3.3.0
@@ -10847,8 +10892,8 @@ snapshots:
       schema-utils: 4.8.7(webpack@5.107.2(esbuild@0.28.2))
       tapable: 2.3.6
       terser-webpack-plugin: 5.6.1(esbuild@0.28.2)(webpack@5.107.2(esbuild@0.28.2))
-      watchpack: 2.6.4
-      webpack-sources: 3.8.0
+      watchpack: 2.8.1
+      webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@swc/core'
