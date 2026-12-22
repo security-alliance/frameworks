@@ -10,7 +10,7 @@
     "cspell": "10.7.0",
     "tailwindcss": "4.3.5",
     "vocs": "2.14.1",
-    "waku": "1.0.0-rc.5"
+    "waku": "1.0.0-rc.6"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
