@@ -1,6 +1,6 @@
 ---
 title: "Mobile Application Security | Security Alliance"
-description: "Secure mobile applications for web3 protocols: trusted execution environment for secrets, certificate pinning, encrypted data storage and transmission"
+description: "Secure mobile applications for web3 protocols: trusted execution environment for secrets, when to pin certificates, encrypted data storage and transmission"
 tags:
   - Engineer/Developer
   - Security Specialist
@@ -10,7 +10,7 @@ contributors:
   - role: reviewed
     users: []
   - role: fact-checked
-    users: []
+    users: [Jeon1691]
 ---
 
 import { TagList, AttributionList, ContributeFooter } from '../../../components'
@@ -20,8 +20,8 @@ import { TagList, AttributionList, ContributeFooter } from '../../../components'
 <TagList tags={frontmatter.tags} />
 <AttributionList contributors={frontmatter.contributors} />
 
-> 🔑 **Key Takeaway**: Mobile Web3 clients need secure storage, transport protection, certificate pinning, and current
-> dependencies—the device is another high-trust wallet gateway.
+> 🔑 **Key Takeaway**: Mobile Web3 clients need secure storage, transport protection (with certificate pinning in
+> high-risk apps), and current dependencies—the device is another high-trust wallet gateway.
 
 Mobile applications are increasingly used as front-ends for web3 protocols. As more projects are using mobile
 applications, it also becomes an increasing target for threat actors. Below, you can find some suggestions to help
@@ -36,7 +36,12 @@ protect your mobile application:
    - Insecure Authorization
 2. Use the trusted execution environment available in the device for secret management.
 3. Ensure that APIs used by the mobile application are secure and follow best practices for authentication and
-authorization by implementing certificate pinning to help prevent man-in-the-middle attacks.
+authorization. Rely on the platform's default TLS certificate validation. For high-risk apps that target
+[MAS-L2](https://mas.owasp.org/Profiles/MAS-L2/), such as wallets that let users move funds, also pin public keys for
+every endpoint you control ([MASVS-NETWORK-2](https://mas.owasp.org/MASVS/controls/MASVS-NETWORK-2/)) to help prevent
+man-in-the-middle attacks. Include at least one backup pin and a plan to update pins: if no pin matches, for
+example after a key rotation without a backup pin, the app cannot connect to the server until users install an update.
+See the [OWASP Pinning Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Pinning_Cheat_Sheet.html).
 4. Encrypt sensitive data stored on the device and during transmission.
 5. Keep the mobile application and its dependencies updated to protect against known vulnerabilities.
 6. Leverage security libraries and frameworks designed for mobile application security, such as OWASP Mobile Security
