@@ -10,7 +10,7 @@ contributors:
   - role: reviewed
     users: []
   - role: fact-checked
-    users: []
+    users: [Jeon1691]
 ---
 
 import { TagList, AttributionList, ContributeFooter, Checklist } from '../../../components'
@@ -55,7 +55,21 @@ third party, and users can unknowingly authorize token transfers on phishing sit
 
 A common pattern is a fake "login" prompt that is actually a permit signature request. **If a
 signature contains fields like `spender`, `value`, `nonce`, and `deadline`, you are signing a
-permit — not a login message.**
+permit — not a login message.** Other permit formats use different field names:
+
+- **DAI-style permit**
+  ([`dai.sol`](https://github.com/makerdao/dss/blob/fa4f6630afb0624d04a003e920b0d71a00331d98/src/dai.sol#L124-L146)):
+  `holder`, `spender`, `nonce`, `expiry`, and `allowed`. `allowed: true` grants an unlimited allowance, and an
+  `expiry` of `0` never expires.
+- **Uniswap Permit2**
+  ([`PermitHash.sol`](https://github.com/Uniswap/permit2/blob/a9f1e5cd88aa4899b027861837498353857a1f50/src/libraries/PermitHash.sol#L8-L35)):
+  `PermitSingle` and `PermitBatch` contain `details` (`token`, `amount`, `expiration`, `nonce`), `spender`, and
+  `sigDeadline`. `PermitTransferFrom`, `PermitBatchTransferFrom`, and their `Witness` variants contain `permitted`
+  (`token`, `amount`), `spender`, `nonce`, and `deadline`.
+
+Revoking an [EIP-2612](https://eips.ethereum.org/EIPS/eip-2612) or DAI allowance does not cancel a permit you already
+signed: until its deadline passes or its nonce is used, anyone holding the signature can submit it and set the
+allowance again.
 
 ## Slippage and MEV Protection
 
