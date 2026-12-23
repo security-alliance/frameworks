@@ -10,7 +10,7 @@ contributors:
   - role: reviewed
     users: [Coinspect]
   - role: fact-checked
-    users: []
+    users: [Jeon1691]
 ---
 
 import { TagList, AttributionList, ContributeFooter } from '../../../../components'
@@ -24,8 +24,9 @@ import { TagList, AttributionList, ContributeFooter } from '../../../../componen
 > power means new ways to hand control to the wrong code.
 
 The Pectra network upgrade introduces **EIP-7702**, which allows a standard Externally Owned Account (EOA) to
-temporarily function like a smart contract wallet. This is achieved via a new transaction type (`0x04`) that lets an EOA
-delegate its authority to a smart contract's code for the duration of a transaction or until it's changed.
+function like a smart contract wallet. This is achieved via a new transaction type (`0x04`) that lets an EOA delegate
+its authority to a smart contract's code. The delegation stays in place after the transaction until another
+authorization changes or clears it, and it is not rolled back if the transaction's execution reverts.
 
 ## Benefits of EIP-7702
 
