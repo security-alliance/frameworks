@@ -71,6 +71,9 @@ application files:
   `package.json` resolve to packages that the public registry does not show. A `.yarnrc.yml` can also set `yarnPath`,
   which makes Yarn execute a local file on any `yarn` command, before any install script runs. Read these files before
   the first install, and remove them from the inspection copy if the task does not need a private registry.
+  In pnpm projects, `pnpm-workspace.yaml` can set [`dangerouslyAllowAllBuilds`](https://pnpm.io/settings/build#dangerouslyallowallbuilds)
+  or [`allowBuilds`](https://pnpm.io/settings/build#allowbuilds) entries to `true`. pnpm blocks dependency build scripts by
+  default, and these settings, shipped with the project, approve them before anyone has reviewed the code.
 
 Run an install with scripts disabled only as an inspection step where the package manager supports it. This does not
 make the dependency safe: later builds, imports, or application startup may execute code that an install-script flag
