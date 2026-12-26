@@ -13,7 +13,7 @@ contributors:
   - role: reviewed
     users: [relotnek, ElliotFriedman]
   - role: fact-checked
-    users: []
+    users: [Jeon1691]
 ---
 
 import { TagList, AttributionList, ContributeFooter } from '../../../components'
@@ -191,24 +191,29 @@ Require a video call with a minimum of 2 _internal_ people present.
      - Verify contract address against official source (token website, CoinGecko) on call
    - Confirm no mistakes in decimal places or token contract
 
-#### Live Monitoring
+#### Live monitoring
 
-**Understanding Blockchain Finality:**
+Track the transaction from broadcast through inclusion in a block. Verify that the intended recipient received the
+expected asset and amount. A block reorganization can still change which transactions are included.
 
-Wait for enough confirmations that a chain reorganization becomes economically infeasible or cryptographically impossible.
+On Ethereum mainnet, validators vote on
+[checkpoints](https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/). A fixed number of
+confirmations or minutes cannot establish finality. Before reporting the transfer as final,
+verify that the block containing the transaction is part of the finalized chain.
 
-**Monitoring phases:**
+Use a trusted Ethereum node to check finality through the
+[JSON-RPC API](https://ethereum.org/developers/docs/apis/json-rpc/).
 
-```
-1. Transaction Broadcast: Appears in mempool, verify correct parameters
-2. First Confirmation: Included in a block
-3. Progressive Confirmations: Each block makes reversal exponentially harder
-4. Finality: Sufficient confirmations reached, transaction irreversible
-```
+1. Fetch the receipt with `eth_getTransactionReceipt`. Check that `status` is `0x1` (success) and record
+   `blockNumber` and `blockHash`.
+2. Call `eth_getBlockByNumber("finalized", false)`. Wait until the returned block number reaches or exceeds
+   the receipt's block number.
+3. Call `eth_getBlockByNumber` with the receipt's block number and `false`. Its hash must match the receipt's
+   `blockHash`. If the hashes differ, fetch a fresh receipt and repeat the checks. If any data is unavailable,
+   wait until you can verify finality.
 
-**Confirmation requirements by chain:**
+**Confirmation targets for other networks:**
 
-- **Ethereum**: 2 epochs (~12.8 minutes)
 - **Bitcoin**: 6 confirmations (~60 minutes)
 - **Polygon**: 128 confirmations (~5 minutes)
 - **Solana**: ~12.8 seconds
@@ -216,8 +221,8 @@ Wait for enough confirmations that a chain reorganization becomes economically i
 **On-call updates from Technical Operator:**
 
 - "Transaction in mempool, parameters correct"
-- "Block 1 confirmed, no anomalies"
-- "Block 12 confirmed, [X.XXX] ETH received and final"
+- "Transaction included, awaiting finality"
+- "Transfer finalized, [X.XXX] ETH received"
 
 #### Dual Confirmation Requirement
 
@@ -336,14 +341,14 @@ Minimum 2 _internal_ people present, verify:
 
 #### Post-Submission Monitoring
 
-Monitor transaction through finality:
+For Ethereum mainnet, use the [same finality check](#live-monitoring) for outgoing transfers.
 
 ```
 1. Copy transaction hash from custody platform
 2. Enter into block explorer immediately
 3. Verify parameters match intended transaction
 4. Monitor confirmation progress:
-   - Ethereum: Wait for 12 confirmations (~3 minutes)
+   - Ethereum mainnet: Verify that the transaction's block is on the finalized chain
    - Bitcoin: Wait for 6 confirmations (~60 minutes)
 5. Watch for recipient confirmation of receipt
 ```
@@ -355,7 +360,7 @@ After transaction reaches finality:
 ```
 1. Internal record (within 15 min):
    - Transaction hash and block number
-   - Timestamp and confirmation count
+   - Timestamp and confirmation count or verified finality status
    - Source wallet balance updated in records
 
 2. Request receipt from recipient (within 30 min):
@@ -432,7 +437,7 @@ For protocol and operational multisig design, thresholds, and runbooks, see
 4. **Use multisig for self-custody**: Multiple signers prevent single points of failure
 5. **Verify addresses live**: Always verify addresses during video calls from authoritative sources
 
-**In cryptocurrency, there are no chargebacks.** Every transaction is final. The procedures in this guide may seem
+**In cryptocurrency, there are no chargebacks.** The procedures in this guide may seem
 extensive, but preventing a single mistake justifies significant operational overhead.
 
 The cost of verification is measured in minutes. The cost of a mistake is measured in millions.
