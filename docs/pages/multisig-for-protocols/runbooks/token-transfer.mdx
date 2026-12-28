@@ -11,7 +11,7 @@ contributors:
   - role: reviewed
     users: []
   - role: fact-checked
-    users: []
+    users: [cryptotrust1]
 ---
 
 import { TagList, AttributionList, ContributeFooter, Checklist } from '../../../../components'
@@ -70,6 +70,7 @@ Sending tokens (ETH, ERC20, SOL, SPL tokens) from a multisig to another address.
 [ ] Correct network (Ethereum/Base/etc.)
 [ ] Expected nonce
 [ ] Recipient address matches independent source
+[ ] Recipient is not the token's own contract address
 [ ] Token is correct
 [ ] Amount is correct
 [ ] Simulation shows expected transfer
@@ -166,11 +167,17 @@ Always verify recipient via independent source:
 
 Never trust an address shared only via chat message.
 
+The recipient must not be the token's own contract address. Block explorers show that address next to wallet addresses,
+so it is easy to copy by mistake. USDT and many other ERC-20 tokens accept such a transfer, the simulation succeeds, and
+the sender cannot move the tokens back. See the
+[ERC-20 reception issue](https://ethereum.org/developers/docs/standards/tokens/erc-20/#erc20-issues).
+
 ### Amount Verification
 
-For ERC20 or SPL tokens, verify decimals:
+For ERC20 or SPL tokens, verify decimals. The same token can use different decimals on different networks:
 
-- USDC or USDS: 6 decimals (1,000,000 = 1 token)
+- USDC and USDT: 6 decimals on Ethereum (1,000,000 = 1 token), 18 decimals on BNB Chain
+- USDS: 18 decimals on Ethereum, 6 decimals on Solana
 - Most ERC20: 18 decimals
 
 ## Common Issues

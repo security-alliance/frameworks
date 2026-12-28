@@ -1038,5 +1038,18 @@
     "role": "contributor",
     "description": null,
     "badges": []
+  },
+  "cryptotrust1": {
+    "slug": "cryptotrust1",
+    "name": "AceChange",
+    "avatar": "https://avatars.githubusercontent.com/cryptotrust1",
+    "github": "https://github.com/cryptotrust1",
+    "twitter": "https://twitter.com/Ace__Change",
+    "website": "https://www.acechange.io",
+    "company": "AceChange",
+    "job_title": null,
+    "role": "contributor",
+    "description": null,
+    "badges": []
   }
 }
